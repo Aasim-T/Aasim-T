@@ -2,53 +2,33 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mohammed Aasim T.A. · Selected projects</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#060c18;color:#f1f7ff;font:17px/1.6 Arial,sans-serif}
-body:before{content:"";position:absolute;inset:0 0 auto;height:700px;background:radial-gradient(ellipse at 74% 40%,#113459aa,transparent 47%),linear-gradient(#648bb010 1px,transparent 1px),linear-gradient(90deg,#648bb010 1px,transparent 1px);background-size:auto,48px 48px,48px 48px;mask-image:linear-gradient(#000,transparent);z-index:-1}
-main{width:min(1120px,90%);margin:auto}
-header,nav,section,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:22px}
-header,footer{padding:26px 0}
-a{color:inherit;text-decoration:none}
-a:hover,a:focus-visible,span,small,b{color:#74fce2}
-b,small,h2,button,footer,nav,.controls{font:14px/1.5 Consolas,monospace}
-b{font-weight:bold;font-size:18px}
-section{padding:20px 0 54px}
-h1{font-size:clamp(48px,7.4vw,92px);line-height:.95;letter-spacing:-.052em;margin:24px 0}
-p{color:#b6c8dd;max-width:490px}
-figure{margin:0;width:46%;flex-shrink:0}
-.model{background:url(knot.png) center/contain no-repeat;aspect-ratio:1}
-canvas{display:block;width:100%;height:100%;opacity:0;touch-action:none;cursor:grab}
-canvas:active{cursor:grabbing}
-.controls{justify-content:center;color:#acbfd9}
-button{border:1px solid #47617b;background:#0c182b;color:white;border-radius:22px;padding:9px 16px;cursor:pointer}
-button:hover{border-color:#74fce2}
-button[hidden]+label{display:none}
-h2,small{letter-spacing:.14em;text-transform:uppercase;color:#74fce2}
-article a{display:grid;grid-template-columns:5% 26% 1fr auto;gap:12px;align-items:center;border-top:1px solid #26374a;padding:26px 0}
-strong{font-size:25px;letter-spacing:-.04em}
-article p{margin:0}
-footer{border-top:1px solid #26374a;color:#acbfd9}
-@media(max-width:760px){section{display:block;padding-bottom:36px}figure{width:min(100%,390px);margin:auto}article a{grid-template-columns:auto 1fr auto}article p{grid-area:2/2/3/4}nav{gap:12px}header,footer{flex-wrap:wrap}h1{font-size:13vw}small{font-size:12px}.controls{gap:10px;font-size:12px}}
-</style>
+<meta name="theme-color" content="#041124">
+<title>Mohammed Aasim T.A. | Portfolio</title>
+<link rel="stylesheet" href="portfolio.css">
 <main>
-<header><a href="https://github.com/Aasim-T"><b>∕∕ Aasim-T</b></a><nav><a href="#projects">Projects</a><a href="./skyline.html">Skyline</a><a href="https://linkedin.com/in/mohammed-aasim-t">LinkedIn ↗</a></nav></header>
-<section>
-<div><small>Chennai, India &nbsp; / &nbsp; LICET</small>
-<h1>Mohammed<br>Aasim T.A<span>.</span></h1>
-<p>I build full-stack applications that help people track wages, understand AI predictions and check whether files have changed.</p>
-<a href="mailto:mohammedaasimb.e@gmail.com"><span>Get in touch ↗</span></a></div>
-<figure><div class="model" role="group" aria-label="Iridescent trefoil knot"><canvas tabindex="0" aria-label="3D trefoil. Drag or use arrow keys to rotate."></canvas></div>
-<figcaption class="controls"><button hidden>Pause</button><label>Drag or use arrow keys</label></figcaption></figure>
+<header>
+  <h1><a href="https://github.com/Aasim-T"><svg viewBox="0 0 40 36"><path d="M2 33 20 3l18 30H20l-4-7h10l-6-10-10 17Z"/></svg>Mohammed Aasim T.A.</a></h1>
+  <nav aria-label="Contact">
+    <a href="https://github.com/Aasim-T" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><path d="M9 21v-3c-3 1-4-1-5-2m11 5v-4q0-1-1-2c4-.5 6-2 6-6q0-2-1.6-3.5Q19 4 18 2q-2 .3-4 1.6a12 12 0 0 0-4 0Q8 2.3 6 2q-1 2-.4 3.5Q4 7 4 9q0 5.3 6 6-1 1-1 2v2"/></svg></a>
+    <a href="https://linkedin.com/in/mohammed-aasim-t" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7m0-11v.5M11 10v7m0-4c0-4 6-5 6 0v4"/></svg></a>
+    <a href="mailto:mohammedaasimb.e@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
+  </nav>
+</header>
+<section aria-label="Interactive trefoil">
+  <div class="model">
+    <canvas tabindex="0" aria-label="Trefoil knot. Drag or press arrow keys to rotate."></canvas>
+  </div>
+  <div class="tools">
+    <button id="motion" hidden aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+    <button id="reset" hidden aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg></button>
+  </div>
+  <a class="sky" href="./skyline.html"><svg viewBox="0 0 24 24"><path d="M3 20V9h6v11m0-11V3h6v17m0-8h6v8H3"/></svg>Skyline</a>
 </section>
-<article id="projects">
-<h2>Selected projects</h2>
-<a href="https://github.com/Aasim-T/MigrantConnect---Niral"><small>01</small><strong>MigrantConnect</strong><p>Find jobs in Tamil Nadu and track days worked, wages due and payments in a shared record.</p><span>↗</span></a>
-<a href="https://github.com/Aasim-T/Technoax"><small>02</small><strong>Technoax</strong><p>Explore the signals behind a media authenticity score across video, audio and text.</p><span>↗</span></a>
-<a href="https://github.com/Aasim-T/sheproof"><small>03</small><strong>SheProof</strong><p>Check whether a file has changed by comparing its hash with a timestamped record on the blockchain.</p><span>↗</span></a>
-</article>
-<footer><a href="https://github.com/Aasim-T?tab=repositories">All repositories ↗</a><a href="https://github.com/Aasim-T/Aasim-T">Built with Three.js · Source ↗</a></footer>
+<nav class="projects" id="projects" aria-label="Projects">
+  <a href="https://github.com/Aasim-T/Aran"><small>01</small>Aran</a>
+  <a href="https://github.com/Aasim-T/Technoax"><small>02</small>Technoax</a>
+  <a href="https://github.com/Aasim-T/zk-age-verify"><small>03</small>ZK Age Verify</a>
+</nav>
 </main>
 <script src="knot.js"></script>
 </html>

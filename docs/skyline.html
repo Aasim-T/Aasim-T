@@ -5,8 +5,8 @@
 <title>Contribution skyline · Aasim-T</title>
 <style>
 *{box-sizing:border-box}
-:root{color-scheme:dark;--mint:#72fce0;--muted:#afc5e1;--line:#273a54}
-body{background:#060c18;color:#f3f8ff;margin:0;font:16px/1.5 Arial,sans-serif}
+:root{color-scheme:dark;--mint:#a5d8ff;--muted:#afc5e1;--line:#273a54}
+body{background:#030d1e;color:#f3f8ff;margin:0;font:16px/1.5 Arial,sans-serif}
 main{width:min(1220px,92%);margin:auto}
 header,.heading,.facts,.day,footer,.range,.zoom,.legend,nav{display:flex;align-items:center;gap:14px}
 header,.heading,footer,.day{justify-content:space-between;flex-wrap:wrap}
@@ -18,8 +18,8 @@ header b{font-size:18px}
 .heading{padding:28px 0 22px}
 h1{margin:0 0 10px;font-size:clamp(30px,4.2vw,58px);letter-spacing:-.055em;line-height:1.05}
 .facts{color:var(--muted);flex-wrap:wrap;gap:6px 18px}
-section{border:1px solid var(--line);border-radius:22px;background:#0a1426;overflow:hidden}
-.range,.zoom{padding:4px;gap:3px;background:#0c192e;border-radius:14px;border:1px solid var(--line)}
+section{border:1px solid var(--line);border-radius:2px;background:#0a1426;overflow:hidden}
+.range,.zoom{padding:4px;gap:3px;background:#0c192e;border-radius:4px;border:1px solid var(--line)}
 button{background:none;border:0;padding:9px 14px;font:inherit;min-height:42px;cursor:pointer;border-radius:10px}
 button:hover{background:#1e3652}
 button[aria-pressed=true]{background:var(--mint);color:#061825;font-weight:700}
@@ -74,7 +74,7 @@ footer{padding:18px 0;color:var(--muted)}
     <canvas tabindex="0" aria-label="3D contribution graph. Use arrow keys to browse days and weeks, plus and minus to zoom, and R to reset." aria-describedby="hint"></canvas>
     <div id="labels" aria-hidden="true"></div>
     <div id="tip" aria-hidden="true"></div>
-    <div class="legend">Less <i style="--c:#274262"></i><i style="--c:#997bff"></i><i style="--c:#729bff"></i><i style="--c:#45cbff"></i><i style="--c:#34e7e5"></i><i style="--c:#94ffe2"></i> More</div>
+    <div class="legend">Less <i style="--c:#1b3552"></i><i style="--c:#355c85"></i><i style="--c:#5684b1"></i><i style="--c:#79addd"></i><i style="--c:#abd6fa"></i><i style="--c:#effaff"></i> More</div>
     <div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="reset">Reset</button></div>
   </div>
   <div class="day" hidden>

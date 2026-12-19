@@ -9,7 +9,7 @@ const base = 'https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/'
 const $ = selector => document.querySelector(selector)
 const canvas = $('canvas')
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n))
-const colors = ['#274262','#997bff','#729bff','#45cbff','#34e7e5','#94ffe2']
+const colors = ['#1b3552','#355c85','#5684b1','#79addd','#abd6fa','#effaff']
 const format = (date, fields={day:'numeric',month:'short',year:'numeric'}) =>
   new Date(date).toLocaleDateString('en-GB',{...fields,timeZone:'UTC'})
 const countText = n => n.toLocaleString('en-US')+' contribution'+(n===1?'':'s')
@@ -64,7 +64,18 @@ function start(data){
     tint.push(light,light,light)
   }
   geometry.setAttribute('color',new Float32BufferAttribute(tint,3))
-  const blocks=new InstancedMesh(geometry,new MeshBasicMaterial({vertexColors:true}),365)
+  // Draw the edges on each box face without a second draw call per day.
+  const material=new MeshBasicMaterial({vertexColors:true})
+  material.defines={USE_UV:""}
+  material.onBeforeCompile=shader=>{
+    shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>',`
+      #include <color_fragment>
+      vec2 edge=min(vUv,1.-vUv)/max(fwidth(vUv),vec2(.00001));
+      float line=1.-smoothstep(.05,1.1,min(edge.x,edge.y));
+      diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.53,.76,1.),.48*line);
+    `)
+  }
+  const blocks=new InstancedMesh(geometry,material,365)
   const outline=new LineSegments(new EdgesGeometry(geometry),new LineBasicMaterial({color:0xffffff}))
   scene.add(blocks,outline)
   const ray=new Raycaster()
