@@ -1,194 +1,55 @@
-<h1 align="center">
-Hi 👋, I'm Mohammed Aasim T.A
-</h1>
-
-<h3 align="center">
-AI Engineer • Blockchain Developer • Full Stack Developer
-</h3>
+<a href="https://aasim-t.github.io/Aasim-T/"><img src="./hero.svg" width="100%" alt="Mohammed Aasim T.A. · Full-stack development, AI and privacy · Chennai, India. Open the interactive Three.js portfolio."></a>
 
 <p align="center">
-Building intelligent software with AI, Blockchain, and modern web technologies.
-</p>
-<p align="center">
-  <a href="https://github.com/Aasim-T">
-    <img src="https://img.shields.io/github/followers/Aasim-T?style=for-the-badge&logo=github" />
-  </a>
-
-  <a href="https://linkedin.com/in/mohammed-aasim-t">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="mailto:mohammedaasimb.e@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://leetcode.com/u/M-Aasim/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
+  <strong><a href="https://aasim-t.github.io/Aasim-T/">Explore in 3D ↗</a></strong> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/mohammed-aasim-t">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:mohammedaasimb.e@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/M-Aasim/">LeetCode</a>
 </p>
 
-- :robot: Building AI-powered applications
-- :chains: Exploring Blockchain & Web3
-- :trophy: Participating in Hackathons
-- :seedling: Learning AI Agents & LLMs
-- :speech_balloon: Ask me about AI, React, Blockchain & Full Stack
-- :mailbox: Reach me via LinkedIn
+I’m **Aasim**, a Computer Science and Engineering student at LICET in Chennai. I like building applications end to end, from the database and API to the screen people use. Hackathons are where I try out new ideas.
 
-<br>
+## Selected projects
 
-<h2 align="left" id="tech">⚡ Tech Arsenal</h2>
+<a href="https://github.com/Aasim-T/SympoApp"><img width="100%" src="./img/project-1.svg" alt="XPLORE’26 · Next.js and Azure · View source"></a>
 
-> Technologies I use to build applications.
+How do you run four college events from one app? [SympoApp](https://github.com/Aasim-T/SympoApp) reads the subdomain and routes participants to the right event, from a treasure hunt to a coding contest.
 
-<table>
-<tr>
+<a href="https://github.com/Aasim-T/Technoax"><img width="100%" src="./img/project-2.svg" alt="Technoax · FastAPI and React · View source"></a>
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=react" width="48" height="48"/>
-<br>React
-</td>
+What made a model flag a piece of media? [Technoax](https://github.com/Aasim-T/Technoax) pairs authenticity scores with explanations so people can inspect the signals behind a prediction.
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48"/>
-<br>Next.js
-</td>
+<a href="https://github.com/Aasim-T/zk-age-verify"><img width="100%" src="./img/project-3.svg" alt="zk-age-verify · Circom and Solidity · View source"></a>
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=ts" width="48" height="48"/>
-<br>TypeScript
-</td>
+Can someone show they’re 18 or older while keeping their birth year private? [This zero-knowledge prototype](https://github.com/Aasim-T/zk-age-verify) demonstrates the idea with fictional data and a Solidity verifier.
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48"/>
-<br>Node.js
-</td>
+[Browse all repositories →](https://github.com/Aasim-T?tab=repositories)
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=express" width="48" height="48"/>
-<br>Express
-</td>
+## Tools I use
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48"/>
-<br>MongoDB
-</td>
+| Area | Tools |
+| --- | --- |
+| Interfaces | React, Next.js, TypeScript, Tailwind CSS, Three.js |
+| APIs and data | Node.js, Express, FastAPI, PostgreSQL, MongoDB |
+| Machine learning | Python, TensorFlow, scikit-learn, SHAP |
+| Blockchain | Solidity, Hardhat, Circom, IPFS |
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=firebase" width="48" height="48"/>
-<br>Firebase
-</td>
+<details>
+<summary>How I made the animated banner</summary>
 
-</tr>
-</table>
-<br>
-<table>
-<tr>
+The [Three.js scene](https://github.com/Aasim-T/Aasim-T/blob/main/src/knot.js) wraps a tube around a trefoil curve. A shader draws fine strands along the surface. The banner rotates a rendered frame inside an SVG. In the [live scene](https://aasim-t.github.io/Aasim-T/), drag the knot or focus it and use the arrow keys.
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=python" width="48"/>
-<br>Python
-</td>
+To rebuild it, run these commands in PowerShell with Node.js 24 and Chrome installed.
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=tensorflow" width="48"/>
-<br>TensorFlow
-</td>
+```powershell
+git clone https://github.com/Aasim-T/Aasim-T.git
+Set-Location Aasim-T
+npm ci
+npm run build
+npm run poster
+Start-Process .\docs\index.html
+```
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=opencv" width="48"/>
-<br>OpenCV
-</td>
+GitHub Pages publishes the files in `docs/` on `main`. The scene uses locally bundled [Three.js](https://github.com/Aasim-T/Aasim-T/blob/main/docs/three-LICENSE.txt) and falls back to a still image without WebGL 2.
 
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=solidity" width="48"/>
-<br>Solidity
-</td>
-
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=ethereum" width="48"/>
-<br>Ethereum
-</td>
-
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=docker" width="48"/>
-<br>Docker
-</td>
-
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=git" width="48"/>
-<br>Git
-</td>
-
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=linux" width="48"/>
-<br>Linux
-</td>
-
-</tr>
-</table>
-<h2 align="left"> Featured Projects</h2>
-<br>
-> Projects that reflect my passion for AI, Blockchain, Full Stack Development, and solving real-world problems.
-
-<table>
-<tr>
-<td width="50%">
-
-### SheProof
-Tamper-proof digital evidence protection system powered by **Blockchain**, **IPFS**, and **SHA-256**.
-
-**Tech Stack:** Next.js • React • Polygon • IPFS • MongoDB
-
-
-</td>
-
-<td width="50%">
-
-### TravelPass
-An AI-powered smart travel platform that simplifies trip planning, bookings, and personalized recommendations.
-
-**Tech Stack:** React • Node.js • Express • MongoDB • AI
-
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### Poneglyph
-Deepfake detection platform leveraging Computer Vision and AI models for media authenticity.
-
-**Tech Stack:** Python • TensorFlow • OpenCV • React
-
-
-</td>
-
-<td width="50%">
-
-### BillFlow AI
-Smart GST billing and business management solution designed for modern enterprises.
-
-**Tech Stack:** React • Node.js • Express • MongoDB
-
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2">
-
-###  RescueMind
-AI-powered emergency response platform providing intelligent assistance during disaster situations.
-
-**Tech Stack:** AI • GIS • React • Python
-
-
-</td>
-</tr>
-</table>
-<hr>
-
-<p align="center">
-  Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-</p>
+</details>
