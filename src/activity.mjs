@@ -45,15 +45,8 @@ export async function readActivity(token) {
 }
 
 export function summarize(days) {
-  let total=0, active=0, run=0, best=0, end=-1, current=0
-  // An unfinished, empty today does not break yesterday's streak.
-  const last = days.length - (days.at(-1)?.count ? 1 : 2)
-  days.forEach(({count},i) => {
-    total += count
-    if (count > 0) active++
-    run = count ? run+1 : 0
-    if (run > 0 && run >= best) { best=run; end=i }
-    if (i === last) current=run
-  })
-  return {total,active,best,end,current,last}
+  return {
+    total: days.reduce((sum,day)=>sum+day.count,0),
+    active: days.filter(day=>day.count>0).length
+  }
 }

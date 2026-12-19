@@ -12,7 +12,7 @@ I’m **Aasim**, a Computer Science and Engineering student at **LICET, Chennai*
 <a href="https://github.com/Aasim-T?tab=repositories">
   <picture>
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/stats-mobile.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/stats.svg" alt="GitHub contributions, active days, public repositories, and current and longest streaks over the past 365 days">
+    <img width="100%" src="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/stats.svg" alt="GitHub activity over the past 365 days, active days, public repositories and a 30-day chart">
   </picture>
 </a>
 
@@ -48,8 +48,7 @@ The [Three.js scene](https://github.com/Aasim-T/Aasim-T/blob/main/src/knot.js) w
 
 The [refresh workflow](https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml) runs twice a day. It reads GitHub’s contribution calendar and public repository count, then publishes the graphics to the [activity branch](https://github.com/Aasim-T/Aasim-T/tree/activity). A failed refresh leaves the last successful images in place.
 
-- The cards and skyline cover the same 365 calendar dates. The repository count includes public forks.
-- A streak counts consecutive days with at least one contribution. An empty day today keeps yesterday’s streak until the day ends. The longest streak is the best within this window.
+- The activity panel and skyline cover the same 365 calendar dates. The repository count includes public forks.
 - Each tower represents one day. Its height scales with the square root of the contribution count so quieter days remain visible.
 
 To rebuild the artwork, use PowerShell with Node.js 24 and Chrome installed.
