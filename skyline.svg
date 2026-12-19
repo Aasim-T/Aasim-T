@@ -1,1861 +1,1841 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="405" viewBox="0 0 1200 405" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="370" viewBox="0 0 1200 370" role="img">
 <title>Contribution skyline · 20 Dec 2025 – 19 Dec 2026</title>
 <desc>Each block represents one day. Taller blocks mean more contributions. Peak of 53 on 16 Dec 2026.</desc>
 <defs>
-<linearGradient id="wall0" x2="0" y2="1"><stop stop-color="#13263c"/><stop offset="1" stop-color="#0e1a30"/></linearGradient>
-<linearGradient id="wall1" x2="0" y2="1"><stop stop-color="#7352dc"/><stop offset="1" stop-color="#422584"/></linearGradient>
-<linearGradient id="wall2" x2="0" y2="1"><stop stop-color="#3d66ee"/><stop offset="1" stop-color="#203b9a"/></linearGradient>
-<linearGradient id="wall3" x2="0" y2="1"><stop stop-color="#098de8"/><stop offset="1" stop-color="#154497"/></linearGradient>
-<linearGradient id="wall4" x2="0" y2="1"><stop stop-color="#04aebd"/><stop offset="1" stop-color="#086588"/></linearGradient>
-<linearGradient id="wall5" x2="0" y2="1"><stop stop-color="#13d8b2"/><stop offset="1" stop-color="#087e95"/></linearGradient>
-<radialGradient id="sky" cx=".57" cy=".55" r=".6"><stop stop-color="#10365a"/><stop offset="1" stop-color="#060c18"/></radialGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#84bcff" opacity=".09"/><circle r="1.5" fill="#91eaff" opacity=".23"/></pattern>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#284867"/></pattern>
 <path id="roof" d="M0 0l17 1.35 -10 13 -17 -1.35Z"/>
-<style>
-text{font-family:monospace;font-size:21px;fill:#b9cfe7}
-.title{font:700 36px Arial,sans-serif;letter-spacing:-1px;fill:#f4f8ff}
-.mint{fill:#72fce0}
-.glint{fill:white;opacity:0}
-@media(prefers-reduced-motion:no-preference){
-  .glint{animation:sweep 8s linear infinite}
-  @keyframes sweep{0%,10%,100%{opacity:0}5%{opacity:.65}}
-}
-</style>
+<style>text{font-family:monospace;font-size:21px;fill:#c9e4fa}</style>
 </defs>
-<rect width="1200" height="405" rx="22" fill="url(#sky)"/>
-<rect width="1200" height="405" rx="22" fill="url(#grid)"/>
-<text class="title" x="46" y="60">Contribution skyline</text>
-<text x="46" y="96">20 Dec 2025 – 19 Dec 2026</text>
-<rect x="902" y="28" width="252" height="56" rx="16" fill="#72fce0"/>
-<text x="932" y="64" style="font:700 25px Arial,sans-serif;fill:#081426">Explore in 3D</text>
-<path d="M1100 66l20-20m-19 0h19v19" stroke="#081426" stroke-width="3" fill="none"/>
-<text class="mint" x="430" y="59">Peak of 53 on 16 Dec 2026</text>
-<g transform="translate(0 -85)">
-<g transform="translate(73 329)">
+<rect width="100%" height="100%" fill="#0c233d"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<text x="40" y="51">20 Dec 2025 – 19 Dec 2026</text>
+<text x="1160" y="51" text-anchor="end">Peak of 53 on 16 Dec 2026</text>
+<g transform="translate(0 -120)">
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(73 329)">
 <title>2025-12-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(158 246.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(158 246.5)">
 <title>2025-12-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(147 260.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(147 260.5)">
 <title>2025-12-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(136 274.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(136 274.5)">
 <title>2025-12-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(125 288.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(125 288.5)">
 <title>2025-12-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(114 302.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(114 302.5)">
 <title>2025-12-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(103 316.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(103 316.5)">
 <title>2025-12-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(92 330.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(92 330.5)">
 <title>2025-12-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(177 248)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(177 248)">
 <title>2025-12-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(166 262)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(166 262)">
 <title>2025-12-29 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(155 276)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(155 276)">
 <title>2025-12-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(144 290)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(144 290)">
 <title>2025-12-31 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(133 304)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(133 304)">
 <title>2026-01-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(122 318)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(122 318)">
 <title>2026-01-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(111 332)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(111 332)">
 <title>2026-01-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(196 249.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(196 249.5)">
 <title>2026-01-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(185 263.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(185 263.5)">
 <title>2026-01-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(174 277.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(174 277.5)">
 <title>2026-01-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(163 291.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(163 291.5)">
 <title>2026-01-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(152 305.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(152 305.5)">
 <title>2026-01-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(141 319.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(141 319.5)">
 <title>2026-01-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(130 333.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(130 333.5)">
 <title>2026-01-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(215 251)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(215 251)">
 <title>2026-01-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(204 265)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(204 265)">
 <title>2026-01-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(193 279)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(193 279)">
 <title>2026-01-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(182 293)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(182 293)">
 <title>2026-01-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(171 307)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(171 307)">
 <title>2026-01-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(160 321)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(160 321)">
 <title>2026-01-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(149 335)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(149 335)">
 <title>2026-01-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(234 252.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(234 252.5)">
 <title>2026-01-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(223 266.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(223 266.5)">
 <title>2026-01-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(212 280.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(212 280.5)">
 <title>2026-01-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(201 294.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(201 294.5)">
 <title>2026-01-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(190 308.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(190 308.5)">
 <title>2026-01-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(179 322.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(179 322.5)">
 <title>2026-01-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(168 336.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(168 336.5)">
 <title>2026-01-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(253 254)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(253 254)">
 <title>2026-01-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(242 268)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(242 268)">
 <title>2026-01-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(231 282)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(231 282)">
 <title>2026-01-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(220 296)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(220 296)">
 <title>2026-01-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(209 310)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(209 310)">
 <title>2026-01-29 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(198 324)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(198 324)">
 <title>2026-01-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(187 338)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(187 338)">
 <title>2026-01-31 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(272 255.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(272 255.5)">
 <title>2026-02-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(261 269.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(261 269.5)">
 <title>2026-02-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(250 283.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(250 283.5)">
 <title>2026-02-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(239 297.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(239 297.5)">
 <title>2026-02-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(228 311.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(228 311.5)">
 <title>2026-02-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(217 325.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(217 325.5)">
 <title>2026-02-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(206 287.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(206 287.5)">
 <title>2026-02-07 · 6</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v55l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v55l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-5426ms"/></g>
-<g transform="translate(291 257)">
+<path fill="#143451" d="M17 1.35l-10 13v55l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v55l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(291 257)">
 <title>2026-02-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(280 271)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(280 271)">
 <title>2026-02-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(269 285)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(269 285)">
 <title>2026-02-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(258 299)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(258 299)">
 <title>2026-02-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(247 313)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(247 313)">
 <title>2026-02-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(236 306)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(236 306)">
 <title>2026-02-13 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-5344ms"/></g>
-<g transform="translate(225 341)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(225 341)">
 <title>2026-02-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(310 258.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(310 258.5)">
 <title>2026-02-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(299 272.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(299 272.5)">
 <title>2026-02-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(288 286.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(288 286.5)">
 <title>2026-02-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(277 300.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(277 300.5)">
 <title>2026-02-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(266 314.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(266 314.5)">
 <title>2026-02-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(255 328.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(255 328.5)">
 <title>2026-02-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(244 342.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(244 342.5)">
 <title>2026-02-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(329 260)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(329 260)">
 <title>2026-02-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(318 274)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(318 274)">
 <title>2026-02-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(307 288)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(307 288)">
 <title>2026-02-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(296 302)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(296 302)">
 <title>2026-02-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(285 316)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(285 316)">
 <title>2026-02-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(274 330)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(274 330)">
 <title>2026-02-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(263 344)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(263 344)">
 <title>2026-02-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(348 240.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(348 240.5)">
 <title>2026-03-01 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-5098ms"/></g>
-<g transform="translate(337 275.5)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(337 275.5)">
 <title>2026-03-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(326 289.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(326 289.5)">
 <title>2026-03-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(315 303.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(315 303.5)">
 <title>2026-03-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(304 317.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(304 317.5)">
 <title>2026-03-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(293 331.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(293 331.5)">
 <title>2026-03-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(282 345.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(282 345.5)">
 <title>2026-03-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(367 263)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(367 263)">
 <title>2026-03-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(356 277)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(356 277)">
 <title>2026-03-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(345 291)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(345 291)">
 <title>2026-03-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(334 268)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(334 268)">
 <title>2026-03-11 · 3</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v40l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-5016ms"/></g>
-<g transform="translate(323 319)">
+<path fill="#143451" d="M17 1.35l-10 13v40l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(323 319)">
 <title>2026-03-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(312 333)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(312 333)">
 <title>2026-03-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(301 347)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(301 347)">
 <title>2026-03-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(386 243.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(386 243.5)">
 <title>2026-03-15 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-4934ms"/></g>
-<g transform="translate(375 278.5)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(375 278.5)">
 <title>2026-03-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(364 292.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(364 292.5)">
 <title>2026-03-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(353 306.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(353 306.5)">
 <title>2026-03-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(342 320.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(342 320.5)">
 <title>2026-03-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(331 334.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(331 334.5)">
 <title>2026-03-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(320 348.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(320 348.5)">
 <title>2026-03-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(405 266)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(405 266)">
 <title>2026-03-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(394 280)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(394 280)">
 <title>2026-03-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(383 264)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(383 264)">
 <title>2026-03-24 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-4852ms"/></g>
-<g transform="translate(372 308)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(372 308)">
 <title>2026-03-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(361 322)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(361 322)">
 <title>2026-03-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(350 336)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(350 336)">
 <title>2026-03-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(339 350)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(339 350)">
 <title>2026-03-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(424 267.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(424 267.5)">
 <title>2026-03-29 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(413 281.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(413 281.5)">
 <title>2026-03-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(402 295.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(402 295.5)">
 <title>2026-03-31 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(391 309.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(391 309.5)">
 <title>2026-04-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(380 323.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(380 323.5)">
 <title>2026-04-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(369 337.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(369 337.5)">
 <title>2026-04-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(358 351.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(358 351.5)">
 <title>2026-04-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(443 269)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(443 269)">
 <title>2026-04-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(432 283)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(432 283)">
 <title>2026-04-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(421 297)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(421 297)">
 <title>2026-04-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(410 311)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(410 311)">
 <title>2026-04-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(399 325)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(399 325)">
 <title>2026-04-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(388 339)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(388 339)">
 <title>2026-04-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(377 353)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(377 353)">
 <title>2026-04-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(462 270.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(462 270.5)">
 <title>2026-04-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(451 284.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(451 284.5)">
 <title>2026-04-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(440 298.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(440 298.5)">
 <title>2026-04-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(429 312.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(429 312.5)">
 <title>2026-04-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(418 326.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(418 326.5)">
 <title>2026-04-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(407 340.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(407 340.5)">
 <title>2026-04-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(396 354.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(396 354.5)">
 <title>2026-04-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(481 272)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(481 272)">
 <title>2026-04-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(470 286)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(470 286)">
 <title>2026-04-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(459 300)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(459 300)">
 <title>2026-04-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(448 314)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(448 314)">
 <title>2026-04-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(437 328)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(437 328)">
 <title>2026-04-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(426 342)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(426 342)">
 <title>2026-04-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(415 356)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(415 356)">
 <title>2026-04-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(500 273.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(500 273.5)">
 <title>2026-04-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(489 287.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(489 287.5)">
 <title>2026-04-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(478 301.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(478 301.5)">
 <title>2026-04-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(467 315.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(467 315.5)">
 <title>2026-04-29 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(456 329.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(456 329.5)">
 <title>2026-04-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(445 343.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(445 343.5)">
 <title>2026-05-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(434 357.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(434 357.5)">
 <title>2026-05-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(519 275)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(519 275)">
 <title>2026-05-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(508 289)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(508 289)">
 <title>2026-05-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(497 303)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(497 303)">
 <title>2026-05-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(486 317)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(486 317)">
 <title>2026-05-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(475 331)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(475 331)">
 <title>2026-05-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(464 345)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(464 345)">
 <title>2026-05-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(453 359)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(453 359)">
 <title>2026-05-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(538 276.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(538 276.5)">
 <title>2026-05-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(527 290.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(527 290.5)">
 <title>2026-05-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(516 304.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(516 304.5)">
 <title>2026-05-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(505 318.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(505 318.5)">
 <title>2026-05-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(494 332.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(494 332.5)">
 <title>2026-05-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(483 346.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(483 346.5)">
 <title>2026-05-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(472 360.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(472 360.5)">
 <title>2026-05-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(557 278)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(557 278)">
 <title>2026-05-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(546 292)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(546 292)">
 <title>2026-05-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(535 306)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(535 306)">
 <title>2026-05-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(524 320)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(524 320)">
 <title>2026-05-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(513 334)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(513 334)">
 <title>2026-05-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(502 348)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(502 348)">
 <title>2026-05-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(491 362)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(491 362)">
 <title>2026-05-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(576 279.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(576 279.5)">
 <title>2026-05-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(565 263.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(565 263.5)">
 <title>2026-05-25 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-4114ms"/></g>
-<g transform="translate(554 307.5)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(554 307.5)">
 <title>2026-05-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(543 321.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(543 321.5)">
 <title>2026-05-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(532 335.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(532 335.5)">
 <title>2026-05-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(521 349.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(521 349.5)">
 <title>2026-05-29 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(510 363.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(510 363.5)">
 <title>2026-05-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(595 281)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(595 281)">
 <title>2026-05-31 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(584 295)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(584 295)">
 <title>2026-06-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(573 309)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(573 309)">
 <title>2026-06-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(562 323)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(562 323)">
 <title>2026-06-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(551 337)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(551 337)">
 <title>2026-06-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(540 321)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(540 321)">
 <title>2026-06-05 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-4032ms"/></g>
-<g transform="translate(529 365)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(529 365)">
 <title>2026-06-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(614 282.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(614 282.5)">
 <title>2026-06-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(603 296.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(603 296.5)">
 <title>2026-06-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(592 310.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(592 310.5)">
 <title>2026-06-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(581 324.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(581 324.5)">
 <title>2026-06-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(570 338.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(570 338.5)">
 <title>2026-06-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(559 352.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(559 352.5)">
 <title>2026-06-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(548 366.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(548 366.5)">
 <title>2026-06-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(633 284)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(633 284)">
 <title>2026-06-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(622 298)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(622 298)">
 <title>2026-06-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(611 312)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(611 312)">
 <title>2026-06-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(600 326)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(600 326)">
 <title>2026-06-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(589 340)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(589 340)">
 <title>2026-06-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(578 354)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(578 354)">
 <title>2026-06-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(567 368)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(567 368)">
 <title>2026-06-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(652 285.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(652 285.5)">
 <title>2026-06-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(641 299.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(641 299.5)">
 <title>2026-06-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(630 313.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(630 313.5)">
 <title>2026-06-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(619 327.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(619 327.5)">
 <title>2026-06-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(608 341.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(608 341.5)">
 <title>2026-06-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(597 355.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(597 355.5)">
 <title>2026-06-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(586 369.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(586 369.5)">
 <title>2026-06-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(671 287)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(671 287)">
 <title>2026-06-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(660 271)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(660 271)">
 <title>2026-06-29 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-3704ms"/></g>
-<g transform="translate(649 315)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(649 315)">
 <title>2026-06-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(638 329)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(638 329)">
 <title>2026-07-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(627 343)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(627 343)">
 <title>2026-07-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(616 357)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(616 357)">
 <title>2026-07-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(605 371)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(605 371)">
 <title>2026-07-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(690 288.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(690 288.5)">
 <title>2026-07-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(679 302.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(679 302.5)">
 <title>2026-07-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(668 316.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(668 316.5)">
 <title>2026-07-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(657 330.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(657 330.5)">
 <title>2026-07-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(646 344.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(646 344.5)">
 <title>2026-07-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(635 358.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(635 358.5)">
 <title>2026-07-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(624 372.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(624 372.5)">
 <title>2026-07-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(709 290)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(709 290)">
 <title>2026-07-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(698 304)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(698 304)">
 <title>2026-07-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(687 318)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(687 318)">
 <title>2026-07-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(676 332)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(676 332)">
 <title>2026-07-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(665 346)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(665 346)">
 <title>2026-07-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(654 360)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(654 360)">
 <title>2026-07-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(643 337)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(643 337)">
 <title>2026-07-18 · 3</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v40l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-3540ms"/></g>
-<g transform="translate(728 248.5)">
+<path fill="#143451" d="M17 1.35l-10 13v40l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(728 248.5)">
 <title>2026-07-19 · 4</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v46l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v46l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-3458ms"/></g>
-<g transform="translate(717 305.5)">
+<path fill="#143451" d="M17 1.35l-10 13v46l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v46l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(717 305.5)">
 <title>2026-07-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(706 319.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(706 319.5)">
 <title>2026-07-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(695 333.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(695 333.5)">
 <title>2026-07-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(684 347.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(684 347.5)">
 <title>2026-07-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(673 361.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(673 361.5)">
 <title>2026-07-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(662 375.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(662 375.5)">
 <title>2026-07-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(747 293)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(747 293)">
 <title>2026-07-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(736 307)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(736 307)">
 <title>2026-07-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(725 321)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(725 321)">
 <title>2026-07-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(714 335)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(714 335)">
 <title>2026-07-29 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(703 328)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(703 328)">
 <title>2026-07-30 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-3376ms"/></g>
-<g transform="translate(692 363)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(692 363)">
 <title>2026-07-31 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(681 377)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(681 377)">
 <title>2026-08-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(766 264.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(766 264.5)">
 <title>2026-08-02 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-3294ms"/></g>
-<g transform="translate(755 308.5)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(755 308.5)">
 <title>2026-08-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(744 301.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(744 301.5)">
 <title>2026-08-04 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-3294ms"/></g>
-<g transform="translate(733 306.5)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(733 306.5)">
 <title>2026-08-05 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-3294ms"/></g>
-<g transform="translate(722 329.5)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(722 329.5)">
 <title>2026-08-06 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-3294ms"/></g>
-<g transform="translate(711 364.5)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(711 364.5)">
 <title>2026-08-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(700 378.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(700 378.5)">
 <title>2026-08-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(785 296)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(785 296)">
 <title>2026-08-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(774 310)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(774 310)">
 <title>2026-08-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(763 324)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(763 324)">
 <title>2026-08-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(752 338)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(752 338)">
 <title>2026-08-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(741 352)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(741 352)">
 <title>2026-08-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(730 366)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(730 366)">
 <title>2026-08-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(719 380)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(719 380)">
 <title>2026-08-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(804 297.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(804 297.5)">
 <title>2026-08-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(793 311.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(793 311.5)">
 <title>2026-08-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(782 325.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(782 325.5)">
 <title>2026-08-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(771 339.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(771 339.5)">
 <title>2026-08-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(760 353.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(760 353.5)">
 <title>2026-08-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(749 367.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(749 367.5)">
 <title>2026-08-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(738 381.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(738 381.5)">
 <title>2026-08-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(823 299)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(823 299)">
 <title>2026-08-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(812 313)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(812 313)">
 <title>2026-08-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(801 327)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(801 327)">
 <title>2026-08-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(790 341)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(790 341)">
 <title>2026-08-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(779 355)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(779 355)">
 <title>2026-08-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(768 369)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(768 369)">
 <title>2026-08-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(757 383)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(757 383)">
 <title>2026-08-29 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(842 300.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(842 300.5)">
 <title>2026-08-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(831 314.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(831 314.5)">
 <title>2026-08-31 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(820 328.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(820 328.5)">
 <title>2026-09-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(809 342.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(809 342.5)">
 <title>2026-09-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(798 356.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(798 356.5)">
 <title>2026-09-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(787 370.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(787 370.5)">
 <title>2026-09-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(776 384.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(776 384.5)">
 <title>2026-09-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(861 302)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(861 302)">
 <title>2026-09-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(850 316)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(850 316)">
 <title>2026-09-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(839 330)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(839 330)">
 <title>2026-09-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(828 344)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(828 344)">
 <title>2026-09-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(817 358)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(817 358)">
 <title>2026-09-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(806 372)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(806 372)">
 <title>2026-09-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(795 386)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(795 386)">
 <title>2026-09-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(880 303.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(880 303.5)">
 <title>2026-09-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(869 317.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(869 317.5)">
 <title>2026-09-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(858 331.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(858 331.5)">
 <title>2026-09-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(847 345.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(847 345.5)">
 <title>2026-09-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(836 359.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(836 359.5)">
 <title>2026-09-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(825 373.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(825 373.5)">
 <title>2026-09-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(814 387.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(814 387.5)">
 <title>2026-09-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(899 275)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(899 275)">
 <title>2026-09-20 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-2720ms"/></g>
-<g transform="translate(888 319)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(888 319)">
 <title>2026-09-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(877 333)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(877 333)">
 <title>2026-09-22 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(866 347)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(866 347)">
 <title>2026-09-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(855 361)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(855 361)">
 <title>2026-09-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(844 375)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(844 375)">
 <title>2026-09-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(833 389)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(833 389)">
 <title>2026-09-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(918 285.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(918 285.5)">
 <title>2026-09-27 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-2638ms"/></g>
-<g transform="translate(907 320.5)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(907 320.5)">
 <title>2026-09-28 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(896 334.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(896 334.5)">
 <title>2026-09-29 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(885 348.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(885 348.5)">
 <title>2026-09-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(874 362.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(874 362.5)">
 <title>2026-10-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(863 376.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(863 376.5)">
 <title>2026-10-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(852 390.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(852 390.5)">
 <title>2026-10-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(937 308)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(937 308)">
 <title>2026-10-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(926 322)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(926 322)">
 <title>2026-10-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(915 336)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(915 336)">
 <title>2026-10-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(904 350)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(904 350)">
 <title>2026-10-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(893 364)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(893 364)">
 <title>2026-10-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(882 357)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(882 357)">
 <title>2026-10-09 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-2556ms"/></g>
-<g transform="translate(871 371)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(871 371)">
 <title>2026-10-10 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-2556ms"/></g>
-<g transform="translate(956 309.5)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(956 309.5)">
 <title>2026-10-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(945 323.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(945 323.5)">
 <title>2026-10-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(934 337.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(934 337.5)">
 <title>2026-10-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(923 351.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(923 351.5)">
 <title>2026-10-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(912 365.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(912 365.5)">
 <title>2026-10-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(901 379.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(901 379.5)">
 <title>2026-10-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(890 393.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(890 393.5)">
 <title>2026-10-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(975 311)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(975 311)">
 <title>2026-10-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(964 325)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(964 325)">
 <title>2026-10-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(953 339)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(953 339)">
 <title>2026-10-20 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(942 353)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(942 353)">
 <title>2026-10-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(931 346)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(931 346)">
 <title>2026-10-22 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-2392ms"/></g>
-<g transform="translate(920 381)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(920 381)">
 <title>2026-10-23 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(909 395)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(909 395)">
 <title>2026-10-24 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(994 312.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(994 312.5)">
 <title>2026-10-25 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(983 326.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(983 326.5)">
 <title>2026-10-26 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(972 340.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(972 340.5)">
 <title>2026-10-27 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(961 317.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(961 317.5)">
 <title>2026-10-28 · 3</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v40l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-2310ms"/></g>
-<g transform="translate(950 347.5)">
+<path fill="#143451" d="M17 1.35l-10 13v40l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(950 347.5)">
 <title>2026-10-29 · 1</title>
-<path fill="#422584" d="M17 1.35l-10 13v24l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-2310ms"/></g>
-<g transform="translate(939 382.5)">
+<path fill="#102944" d="M17 1.35l-10 13v24l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v24l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(939 382.5)">
 <title>2026-10-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(928 396.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(928 396.5)">
 <title>2026-10-31 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1013 314)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1013 314)">
 <title>2026-11-01 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1002 328)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1002 328)">
 <title>2026-11-02 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(991 342)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(991 342)">
 <title>2026-11-03 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(980 356)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(980 356)">
 <title>2026-11-04 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(969 370)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(969 370)">
 <title>2026-11-05 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(958 384)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(958 384)">
 <title>2026-11-06 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(947 398)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(947 398)">
 <title>2026-11-07 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1032 315.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1032 315.5)">
 <title>2026-11-08 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1021 329.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1021 329.5)">
 <title>2026-11-09 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1010 343.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1010 343.5)">
 <title>2026-11-10 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(999 357.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(999 357.5)">
 <title>2026-11-11 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(988 371.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(988 371.5)">
 <title>2026-11-12 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(977 385.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(977 385.5)">
 <title>2026-11-13 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(966 399.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(966 399.5)">
 <title>2026-11-14 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1051 317)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1051 317)">
 <title>2026-11-15 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1040 331)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1040 331)">
 <title>2026-11-16 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1029 345)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1029 345)">
 <title>2026-11-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1018 359)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1018 359)">
 <title>2026-11-18 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1007 373)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1007 373)">
 <title>2026-11-19 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(996 307)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(996 307)">
 <title>2026-11-20 · 14</title>
-<path fill="#154497" d="M17 1.35l-10 13v83l10 -13Z"/>
-<path fill="url(#wall3)" d="M-10 13l17 1.35v83l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#45cbff"/><use xlink:href="#roof" class="glint" style="animation-delay:-2064ms"/></g>
-<g transform="translate(985 401)">
+<path fill="#193958" d="M17 1.35l-10 13v83l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v83l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(985 401)">
 <title>2026-11-21 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1070 288.5)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1070 288.5)">
 <title>2026-11-22 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1982ms"/></g>
-<g transform="translate(1059 250.5)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1059 250.5)">
 <title>2026-11-23 · 15</title>
-<path fill="#154497" d="M17 1.35l-10 13v85l10 -13Z"/>
-<path fill="url(#wall3)" d="M-10 13l17 1.35v85l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#45cbff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1982ms"/></g>
-<g transform="translate(1048 309.5)">
+<path fill="#193958" d="M17 1.35l-10 13v85l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v85l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1048 309.5)">
 <title>2026-11-24 · 3</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v40l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1982ms"/></g>
-<g transform="translate(1037 260.5)">
+<path fill="#143451" d="M17 1.35l-10 13v40l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1037 260.5)">
 <title>2026-11-25 · 22</title>
-<path fill="#086588" d="M17 1.35l-10 13v103l10 -13Z"/>
-<path fill="url(#wall4)" d="M-10 13l17 1.35v103l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#34e7e5"/><use xlink:href="#roof" class="glint" style="animation-delay:-1982ms"/></g>
-<g transform="translate(1026 326.5)">
+<path fill="#1b4163" d="M17 1.35l-10 13v103l10 -13Z"/>
+<path fill="#386487" d="M-10 13l17 1.35v103l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#b4d1e9"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1026 326.5)">
 <title>2026-11-26 · 5</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v51l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v51l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1982ms"/></g>
-<g transform="translate(1015 345.5)">
+<path fill="#143451" d="M17 1.35l-10 13v51l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v51l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1015 345.5)">
 <title>2026-11-27 · 4</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v46l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v46l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1982ms"/></g>
-<g transform="translate(1004 328.5)">
+<path fill="#143451" d="M17 1.35l-10 13v46l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v46l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1004 328.5)">
 <title>2026-11-28 · 12</title>
-<path fill="#154497" d="M17 1.35l-10 13v77l10 -13Z"/>
-<path fill="url(#wall3)" d="M-10 13l17 1.35v77l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#45cbff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1982ms"/></g>
-<g transform="translate(1089 268)">
+<path fill="#193958" d="M17 1.35l-10 13v77l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v77l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1089 268)">
 <title>2026-11-29 · 6</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v55l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v55l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1900ms"/></g>
-<g transform="translate(1078 334)">
+<path fill="#143451" d="M17 1.35l-10 13v55l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v55l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1078 334)">
 <title>2026-11-30 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1067 318)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1067 318)">
 <title>2026-12-01 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1900ms"/></g>
-<g transform="translate(1056 298)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1056 298)">
 <title>2026-12-02 · 9</title>
-<path fill="#154497" d="M17 1.35l-10 13v67l10 -13Z"/>
-<path fill="url(#wall3)" d="M-10 13l17 1.35v67l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#45cbff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1900ms"/></g>
-<g transform="translate(1045 309)">
+<path fill="#193958" d="M17 1.35l-10 13v67l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v67l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1045 309)">
 <title>2026-12-03 · 10</title>
-<path fill="#154497" d="M17 1.35l-10 13v70l10 -13Z"/>
-<path fill="url(#wall3)" d="M-10 13l17 1.35v70l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#45cbff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1900ms"/></g>
-<g transform="translate(1034 353)">
+<path fill="#193958" d="M17 1.35l-10 13v70l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v70l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1034 353)">
 <title>2026-12-04 · 3</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v40l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1900ms"/></g>
-<g transform="translate(1023 367)">
+<path fill="#143451" d="M17 1.35l-10 13v40l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1023 367)">
 <title>2026-12-05 · 3</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v40l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1900ms"/></g>
-<g transform="translate(1108 291.5)">
+<path fill="#143451" d="M17 1.35l-10 13v40l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v40l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1108 291.5)">
 <title>2026-12-06 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1818ms"/></g>
-<g transform="translate(1097 292.5)">
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1097 292.5)">
 <title>2026-12-07 · 4</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v46l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v46l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1818ms"/></g>
-<g transform="translate(1086 282.5)">
+<path fill="#143451" d="M17 1.35l-10 13v46l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v46l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1086 282.5)">
 <title>2026-12-08 · 10</title>
-<path fill="#154497" d="M17 1.35l-10 13v70l10 -13Z"/>
-<path fill="url(#wall3)" d="M-10 13l17 1.35v70l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#45cbff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1818ms"/></g>
-<g transform="translate(1075 311.5)">
+<path fill="#193958" d="M17 1.35l-10 13v70l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v70l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1075 311.5)">
 <title>2026-12-09 · 6</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v55l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v55l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1818ms"/></g>
-<g transform="translate(1064 313.5)">
+<path fill="#143451" d="M17 1.35l-10 13v55l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v55l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1064 313.5)">
 <title>2026-12-10 · 9</title>
-<path fill="#154497" d="M17 1.35l-10 13v67l10 -13Z"/>
-<path fill="url(#wall3)" d="M-10 13l17 1.35v67l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#45cbff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1818ms"/></g>
-<g transform="translate(1053 335.5)">
+<path fill="#193958" d="M17 1.35l-10 13v67l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v67l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1053 335.5)">
 <title>2026-12-11 · 7</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v59l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v59l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1818ms"/></g>
-<g transform="translate(1042 349.5)">
+<path fill="#143451" d="M17 1.35l-10 13v59l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v59l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1042 349.5)">
 <title>2026-12-12 · 7</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v59l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v59l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1818ms"/></g>
-<g transform="translate(1127 275)">
+<path fill="#143451" d="M17 1.35l-10 13v59l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v59l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1127 275)">
 <title>2026-12-13 · 5</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v51l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v51l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1736ms"/></g>
-<g transform="translate(1116 273)">
+<path fill="#143451" d="M17 1.35l-10 13v51l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v51l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1116 273)">
 <title>2026-12-14 · 9</title>
-<path fill="#154497" d="M17 1.35l-10 13v67l10 -13Z"/>
-<path fill="url(#wall3)" d="M-10 13l17 1.35v67l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#45cbff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1736ms"/></g>
-<g transform="translate(1105 295)">
+<path fill="#193958" d="M17 1.35l-10 13v67l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v67l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1105 295)">
 <title>2026-12-15 · 7</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v59l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v59l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1736ms"/></g>
-<g transform="translate(1094 210)">
+<path fill="#143451" d="M17 1.35l-10 13v59l10 -13Z"/>
+<path fill="#254b6b" d="M-10 13l17 1.35v59l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#7297b8"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1094 210)">
 <title>2026-12-16 · 53</title>
-<path fill="#087e95" d="M17 1.35l-10 13v158l10 -13Z"/>
-<path fill="url(#wall5)" d="M-10 13l17 1.35v158l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#94ffe2"/><use xlink:href="#roof" class="glint" style="animation-delay:-1736ms"/></g>
-<g transform="translate(1083 379)">
+<path fill="#214869" d="M17 1.35l-10 13v158l10 -13Z"/>
+<path fill="#48769b" d="M-10 13l17 1.35v158l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#edf7ff"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1083 379)">
 <title>2026-12-17 · 0</title>
-<path fill="#0e1a30" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#13263c" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#19314c"/></g>
-<g transform="translate(1072 363)">
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1072 363)">
 <title>2026-12-18 · 2</title>
-<path fill="#422584" d="M17 1.35l-10 13v33l10 -13Z"/>
-<path fill="url(#wall1)" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#997bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1736ms"/></g>
-<g transform="translate(1061 347)">
-<title>2026-12-19 · 8</title>
-<path fill="#203b9a" d="M17 1.35l-10 13v63l10 -13Z"/>
-<path fill="url(#wall2)" d="M-10 13l17 1.35v63l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#729bff"/><use xlink:href="#roof" class="glint" style="animation-delay:-1736ms"/></g>
+<path fill="#102944" d="M17 1.35l-10 13v33l10 -13Z"/>
+<path fill="#1b3d5c" d="M-10 13l17 1.35v33l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#517596"/></g>
+<g stroke="#c9e4fa" stroke-width="1.1" stroke-linejoin="round" transform="translate(1061 340)">
+<title>2026-12-19 · 10</title>
+<path fill="#193958" d="M17 1.35l-10 13v70l10 -13Z"/>
+<path fill="#305879" d="M-10 13l17 1.35v70l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#94b7d5"/></g>
 <text x="103" y="384" text-anchor="middle">Jan</text>
 <text x="198" y="391.5" text-anchor="middle">Feb</text>
 <text x="274" y="397.5" text-anchor="middle">Mar</text>
@@ -1871,6 +1851,5 @@ text{font-family:monospace;font-size:21px;fill:#b9cfe7}
 <text x="68" y="274">Mon</text>
 <text x="46" y="302">Wed</text>
 <text x="24" y="330">Fri</text>
-<text x="158" y="448" text-anchor="end">Less</text><rect x="176" y="429" width="22" height="22" rx="5" fill="#19314c"/><rect x="206" y="429" width="22" height="22" rx="5" fill="#997bff"/><rect x="236" y="429" width="22" height="22" rx="5" fill="#729bff"/><rect x="266" y="429" width="22" height="22" rx="5" fill="#45cbff"/><rect x="296" y="429" width="22" height="22" rx="5" fill="#34e7e5"/><rect x="326" y="429" width="22" height="22" rx="5" fill="#94ffe2"/><text x="366" y="448">More</text>
 </g>
 </svg>
