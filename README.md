@@ -1,55 +1,72 @@
-<a href="https://aasim-t.github.io/Aasim-T/"><img src="./hero.svg" width="100%" alt="Mohammed Aasim T.A. · Full-stack development, AI and privacy · Chennai, India. Open the interactive Three.js portfolio."></a>
+<a href="https://aasim-t.github.io/Aasim-T/"><img src="./hero.svg" width="100%" alt="Mohammed Aasim T.A. · Full-stack development, explainable AI and privacy · Chennai, India. Open the interactive Three.js portfolio."></a>
 
 <p align="center">
-  <strong><a href="https://aasim-t.github.io/Aasim-T/">Explore in 3D ↗</a></strong> &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/mohammed-aasim-t">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:mohammedaasimb.e@gmail.com">Email</a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/M-Aasim/">LeetCode</a>
+  <a href="https://aasim-t.github.io/Aasim-T/"><img width="24%" src="./img/3d.svg" alt="View in 3D"></a>
+  <a href="https://linkedin.com/in/mohammed-aasim-t"><img width="24%" src="./img/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:mohammedaasimb.e@gmail.com"><img width="24%" src="./img/email.svg" alt="Email"></a>
+  <a href="https://leetcode.com/u/M-Aasim/"><img width="24%" src="./img/leetcode.svg" alt="LeetCode"></a>
 </p>
 
-I’m **Aasim**, a Computer Science and Engineering student at LICET in Chennai. I like building applications end to end, from the database and API to the screen people use. Hackathons are where I try out new ideas.
+I’m **Aasim**, a Computer Science and Engineering student at **LICET, Chennai**. I build full-stack applications and explore explainable AI and privacy at hackathons. I’m especially interested in how people can check what software tells them.
+
+<a href="https://github.com/Aasim-T?tab=repositories">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/stats-mobile.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/stats.svg" alt="GitHub contributions, active days, public repositories, and current and longest streaks over the past 365 days">
+  </picture>
+</a>
+
+<a href="https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/skyline.svg" alt="3D contribution skyline for the past year. Each block is a day and taller blocks represent more GitHub contributions. Open the refresh history."></a>
+
+## Tech stack
+
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Aasim-T/Aasim-T/main/img/stack-mobile.svg">
+  <img src="./img/stack.svg" width="100%" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Three.js, Node.js, Express, FastAPI, Java, PostgreSQL, MongoDB, Python, TensorFlow, scikit-learn, Solidity, Hardhat and Git">
+</picture>
 
 ## Selected projects
 
-<a href="https://github.com/Aasim-T/SympoApp"><img width="100%" src="./img/project-1.svg" alt="XPLORE’26 · Next.js and Azure · View source"></a>
+<a href="https://github.com/Aasim-T/SympoApp"><img width="100%" src="./img/project-1.svg" alt="XPLORE’26 · Event platform · Next.js and Azure · View source"></a>
 
-How do you run four college events from one app? [SympoApp](https://github.com/Aasim-T/SympoApp) reads the subdomain and routes participants to the right event, from a treasure hunt to a coding contest.
+[SympoApp](https://github.com/Aasim-T/SympoApp) serves four college events from one Next.js app. The subdomain routes participants to the treasure hunt, CTF, coding contest or quiz.
 
-<a href="https://github.com/Aasim-T/Technoax"><img width="100%" src="./img/project-2.svg" alt="Technoax · FastAPI and React · View source"></a>
+<a href="https://github.com/Aasim-T/Technoax"><img width="100%" src="./img/project-2.svg" alt="Technoax · Media authenticity · FastAPI and React · View source"></a>
 
-What made a model flag a piece of media? [Technoax](https://github.com/Aasim-T/Technoax) pairs authenticity scores with explanations so people can inspect the signals behind a prediction.
+[Technoax](https://github.com/Aasim-T/Technoax) pairs authenticity scores with explanations so people can inspect why a model flagged a video, audio clip or text.
 
-<a href="https://github.com/Aasim-T/zk-age-verify"><img width="100%" src="./img/project-3.svg" alt="zk-age-verify · Circom and Solidity · View source"></a>
+<a href="https://github.com/Aasim-T/zk-age-verify"><img width="100%" src="./img/project-3.svg" alt="zk-age-verify · Zero-knowledge proof · Circom and Solidity · View source"></a>
 
-Can someone show they’re 18 or older while keeping their birth year private? [This zero-knowledge prototype](https://github.com/Aasim-T/zk-age-verify) demonstrates the idea with fictional data and a Solidity verifier.
+[zk-age-verify](https://github.com/Aasim-T/zk-age-verify) uses fictional data to demonstrate how someone can prove they’re at least 18 without revealing their birth year.
 
 [Browse all repositories →](https://github.com/Aasim-T?tab=repositories)
 
-## Tools I use
-
-| Area | Tools |
-| --- | --- |
-| Interfaces | React, Next.js, TypeScript, Tailwind CSS, Three.js |
-| APIs and data | Node.js, Express, FastAPI, PostgreSQL, MongoDB |
-| Machine learning | Python, TensorFlow, scikit-learn, SHAP |
-| Blockchain | Solidity, Hardhat, Circom, IPFS |
-
 <details>
-<summary>How I made the animated banner</summary>
+<summary>How the profile works</summary>
 
-The [Three.js scene](https://github.com/Aasim-T/Aasim-T/blob/main/src/knot.js) wraps a tube around a trefoil curve. A shader draws fine strands along the surface. The banner rotates a rendered frame inside an SVG. In the [live scene](https://aasim-t.github.io/Aasim-T/), drag the knot or focus it and use the arrow keys.
+The [Three.js scene](https://github.com/Aasim-T/Aasim-T/blob/main/src/knot.js) wraps a tube around a trefoil curve. A shader draws strands along the surface. The SVG banner rotates a rendered frame while CSS types the introduction. Drag the knot in the [interactive version](https://aasim-t.github.io/Aasim-T/) or focus it and use the arrow keys.
 
-To rebuild it, run these commands in PowerShell with Node.js 24 and Chrome installed.
+The [refresh workflow](https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml) runs twice a day. It reads GitHub’s contribution calendar and public repository count, then publishes the graphics to the [activity branch](https://github.com/Aasim-T/Aasim-T/tree/activity). A failed refresh leaves the last successful images in place.
+
+- The cards and skyline cover the same 365 calendar dates. The repository count includes public forks.
+- A streak counts consecutive days with at least one contribution. An empty day today keeps yesterday’s streak until the day ends. The longest streak is the best within this window.
+- Each tower represents one day. Its height scales with the square root of the contribution count so quieter days remain visible.
+
+To rebuild the artwork, use PowerShell with Node.js 24 and Chrome installed.
 
 ```powershell
 git clone https://github.com/Aasim-T/Aasim-T.git
 Set-Location Aasim-T
 npm ci
+npm test
 npm run build
 npm run poster
+npm run artwork
 Start-Process .\docs\index.html
 ```
 
-GitHub Pages publishes the files in `docs/` on `main`. The scene uses locally bundled [Three.js](https://github.com/Aasim-T/Aasim-T/blob/main/docs/three-LICENSE.txt) and falls back to a still image without WebGL 2.
+For a manual data refresh, use **Actions → Refresh profile graphics → Run workflow** on `main`. The workflow uses GitHub’s built-in token. For a local preview, `npm run activity` reads `GH_TOKEN` from the environment and writes to `generated/`. Calendar visibility depends on the account behind the token.
+
+GitHub Pages publishes `docs/` on `main`. The scene bundles [Three.js](https://github.com/Aasim-T/Aasim-T/blob/main/docs/three-LICENSE.txt) and falls back to a still image without WebGL 2. Tech logos come from [Devicon](https://github.com/devicons/devicon) and belong to their respective owners.
 
 </details>

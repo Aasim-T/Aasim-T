@@ -1,5 +1,5 @@
 import { chromium } from 'playwright-core'
-import { writeFileSync, readFileSync } from 'node:fs'
+import { writeFileSync } from 'node:fs'
 const browser=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader']})
 try {
   const page=await browser.newPage()
@@ -9,5 +9,5 @@ try {
   await page.waitForSelector('canvas[data-ready]',{timeout:15000})
   const data=await page.locator('canvas').evaluate(c=>c.toDataURL())
   writeFileSync('docs/knot.png',Buffer.from(data.split(',')[1],'base64'))
-  writeFileSync('hero.svg',readFileSync('src/hero.svg','utf8').replace('POSTER',data))
+  await import('./hero.mjs')
 } finally { await browser.close() }

@@ -2,8 +2,20 @@
   "private": true,
   "scripts": {
     "build": "esbuild src/knot.js --bundle --minify --outfile=docs/knot.js",
-    "poster": "node src/poster.mjs"
+    "poster": "node src/poster.mjs",
+    "hero": "node src/hero.mjs",
+    "stack": "node src/stack.mjs",
+    "activity": "node src/refresh.mjs",
+    "test": "node --test src/activity.test.mjs",
+    "cards": "node src/cards.mjs",
+    "artwork": "npm run hero && npm run stack && npm run cards"
   },
-  "dependencies": { "three": "0.187.0" },
-  "devDependencies": { "esbuild": "0.28.2", "playwright-core": "1.66.1" }
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "devicon": "2.18.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
 }

@@ -8,6 +8,18 @@
 .orbit{transform-origin:920px 245px;animation:spin 24s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.spin,.orbit{animation:none}}
+
+.typing{display:none}
+@media(prefers-reduced-motion:no-preference){
+  .fallback{display:none}
+  .typing{display:inline}
+  .mask{animation:reveal 16s steps(var(--length),end) var(--delay) infinite both}
+  .caret{opacity:0;animation:slide 16s steps(var(--length),end) var(--delay) infinite}
+  @keyframes reveal{0%,25%,100%{transform:scaleX(0)}9%,21%{transform:scaleX(1)}}
+  @keyframes slide{0%{transform:translateX(0);opacity:1}9%,21%{transform:translateX(var(--width));opacity:1}24.99%{transform:translateX(0);opacity:1}25%,100%{transform:translateX(0);opacity:0}}
+  .trail{animation:glide 5s ease-in-out infinite}
+  @keyframes glide{0%{stroke-dashoffset:80}100%{stroke-dashoffset:-336}}
+}
 </style>
 </defs>
 <rect width="1200" height="490" rx="22" fill="url(#bg)"/>
@@ -21,12 +33,43 @@
 <g fill="#72fce0">
 <path d="M58 84L77 49H88L107 84H95L82 60L69 84Z M78 84L83 74L88 84Z"/>
 <text x="126" y="75" font-family="monospace" font-size="21" letter-spacing="3">AASIM-T</text>
-<path d="M267 68H596" stroke="#335067"/>
+<path d="M267 68H596" stroke="#335067"/><path class="trail" d="M267 68H596" stroke-width="2" stroke="#72fce0" stroke-dasharray="80 336"/>
 </g>
 <g font-family="Arial, sans-serif" fill="#f4f8ff">
 <text x="53" y="205" font-size="100" font-weight="700" letter-spacing="-6">Mohammed</text>
 <text x="53" y="301" font-size="106" font-weight="700" letter-spacing="-6">Aasim T.A<tspan fill="#72fce0">.</tspan></text>
-<text x="61" y="365" font-size="29" fill="#c7d9ef">Full-stack development  ·  AI  ·  Privacy</text>
+<text class="fallback" x="61" y="365" font-size="29" fill="#c7d9ef">Full-stack development  ·  AI  ·  Privacy</text>
+</g>
+<g class="typing" transform="translate(103 333)">
+<path fill="none" stroke="#72fce0" stroke-width="5" stroke-linejoin="round" d="M-39 12l14 14-14 14"/>
+<clipPath id="reveal0">
+    <rect class="mask" width="480" height="52" style="--delay:-1.5s;--length:24"/>
+  </clipPath>
+  <g fill="#78ffe1" style="--delay:-1.5s;--length:24;--width:480px">
+    <text y="37" font-size="33" font-family="monospace" textLength="480" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal0)">I build full-stack apps.</text>
+    <path class="caret" d="M4 11H9V42H4Z"/>
+  </g>
+<clipPath id="reveal1">
+    <rect class="mask" width="500" height="52" style="--delay:2.5s;--length:25"/>
+  </clipPath>
+  <g fill="#7fd7ff" style="--delay:2.5s;--length:25;--width:500px">
+    <text y="37" font-size="33" font-family="monospace" textLength="500" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal1)">I explore explainable AI.</text>
+    <path class="caret" d="M4 11H9V42H4Z"/>
+  </g>
+<clipPath id="reveal2">
+    <rect class="mask" width="520" height="52" style="--delay:6.5s;--length:26"/>
+  </clipPath>
+  <g fill="#c4b1ff" style="--delay:6.5s;--length:26;--width:520px">
+    <text y="37" font-size="33" font-family="monospace" textLength="520" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal2)">I prototype privacy tools.</text>
+    <path class="caret" d="M4 11H9V42H4Z"/>
+  </g>
+<clipPath id="reveal3">
+    <rect class="mask" width="420" height="52" style="--delay:10.5s;--length:21"/>
+  </clipPath>
+  <g fill="#78ffe1" style="--delay:10.5s;--length:21;--width:420px">
+    <text y="37" font-size="33" font-family="monospace" textLength="420" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal3)">I draw with Three.js.</text>
+    <path class="caret" d="M4 11H9V42H4Z"/>
+  </g>
 </g>
 <text x="62" y="436" font-size="19" fill="#72fce0" font-family="monospace" letter-spacing="2">CHENNAI, INDIA  /  LICET</text>
 </svg>
