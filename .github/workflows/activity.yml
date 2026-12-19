@@ -1,0 +1,46 @@
+name: Refresh profile graphics
+on:
+  schedule:
+    - cron: '17 2,14 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/activity.yml
+      - src/activity*.mjs
+      - src/refresh.mjs
+      - src/stats.mjs
+      - src/skyline.mjs
+
+permissions:
+  contents: write
+concurrency: profile-graphics
+jobs:
+  update:
+    if: github.repository == 'Aasim-T/Aasim-T' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Test calculations
+        run: node --test src/activity.test.mjs
+      - name: Generate all three images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node src/refresh.mjs
+      - name: Publish together on the activity branch
+        run: |
+          if git show-ref --verify --quiet refs/remotes/origin/activity; then
+            git switch --track origin/activity
+          else
+            git switch --orphan activity
+          fi
+          cp generated/*.svg .
+          git add stats.svg stats-mobile.svg skyline.svg
+          if git diff --staged --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh GitHub activity and contribution skyline'
+          git push origin HEAD:refs/heads/activity
