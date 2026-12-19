@@ -1,25 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="660" viewBox="0 0 590 660" font-family="Arial,sans-serif">
-  <title>GitHub activity over 365 days through 2026-12-19. 279 contributions, 50 active days, 17 public repositories. Current streak 2 days, best streak 16 days.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="320" viewBox="0 0 590 320" font-family="Arial,sans-serif">
+  <title>GitHub activity over 365 days through 2026-12-19. 282 contributions, 50 active days, 17 public repositories.</title>
   <defs>
     <linearGradient id="base" x2="1" y2=".7"><stop stop-color="#10233d"/><stop offset="1" stop-color="#070e1d"/></linearGradient>
     <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#79ffe1"/><stop offset="1" stop-color="#257ee9"/></linearGradient>
-    <linearGradient id="on" x2="1" y2="1"><stop stop-color="#9edbff"/><stop offset="1" stop-color="#a695ff"/></linearGradient>
-    <linearGradient id="fire" x2=".2" y2="1"><stop stop-color="#fff3bc"/><stop offset=".55" stop-color="#ffab72"/><stop offset="1" stop-color="#ff667d"/></linearGradient>
-    <rect id="panel" x="1" y="1" width="588" height="318" rx="23" fill="url(#base)" stroke="#253958" stroke-width="2"/>
     <style>@media(prefers-reduced-motion:no-preference){
       .bar{transform-origin:center bottom;transform-box:fill-box;animation:grow .6s ease-out backwards}
       @keyframes grow{from{transform:scaleY(.05)}}
-      #flame{transform-origin:49px 62px;animation:burn 2s ease-in-out infinite alternate}
-      @keyframes burn{to{transform:scale(.94,1.09) skewX(3deg)}}
     }</style>
   </defs>
-  <g><use href="#panel"/>
+  <rect x="1" y="1" width="588" height="318" rx="23" fill="url(#base)" stroke="#253958" stroke-width="2"/>
   <path d="M32 45h8l6-15 8 27 6-12h10" stroke="#72fce0" fill="none" stroke-linejoin="round" stroke-width="4"/>
   <text x="84" y="55" font-size="31" fill="#f4f9ff" font-weight="700" text-anchor="start">GitHub activity</text>
   <text x="557" y="53" font-size="20" fill="#72fce0" font-weight="700" text-anchor="end">365 DAYS</text>
   <path d="M32 78H558 M32 197H558" stroke="#334864"/>
-  <text x="32" y="139" font-size="53" fill="#72fce0" font-weight="700" text-anchor="start">279</text><text x="32" y="175" font-size="24" fill="#b4c6df" font-weight="400" text-anchor="start">Contributions</text><text x="230" y="139" font-size="53" fill="#71bcff" font-weight="700" text-anchor="start">50</text><text x="230" y="175" font-size="24" fill="#b4c6df" font-weight="400" text-anchor="start">Active days</text><text x="407" y="139" font-size="53" fill="#b8a7ff" font-weight="700" text-anchor="start">17</text><text x="407" y="175" font-size="24" fill="#b4c6df" font-weight="400" text-anchor="start">Public repos</text>
-  <text x="32" y="230" font-size="20" fill="#b4c6df" font-weight="400" text-anchor="start">Last 30 days</text>
+  <text x="32" y="139" font-size="53" fill="#72fce0" font-weight="700" text-anchor="start">282</text><text x="32" y="175" font-size="24" fill="#b4c6df" font-weight="400" text-anchor="start">Contributions</text><text x="230" y="139" font-size="53" fill="#71bcff" font-weight="700" text-anchor="start">50</text><text x="230" y="175" font-size="24" fill="#b4c6df" font-weight="400" text-anchor="start">Active days</text><text x="407" y="139" font-size="53" fill="#b8a7ff" font-weight="700" text-anchor="start">17</text><text x="407" y="175" font-size="24" fill="#b4c6df" font-weight="400" text-anchor="start">Public repos</text>
+  <g transform="translate(0 0)">
+  <text x="32" y="230" font-size="22" fill="#b4c6df" font-weight="400" text-anchor="start">Last 30 days</text>
+  <text x="555" y="230" font-size="22" fill="#72fce0" font-weight="400" text-anchor="end">238 contributions</text>
+  <g transform="translate(0 0)">
   <rect x="32" y="276" rx="2" width="12" height="13" fill="url(#bar)" class="bar" style="animation-delay:0ms"><title>2026-11-20 · 14</title></rect>
 <rect x="49.7" y="286" rx="2" width="12" height="3" fill="#415474" class="bar" style="animation-delay:28ms"><title>2026-11-21 · 0</title></rect>
 <rect x="67.4" y="284" rx="2" width="12" height="5" fill="url(#bar)" class="bar" style="animation-delay:56ms"><title>2026-11-22 · 2</title></rect>
@@ -49,70 +47,5 @@
 <rect x="492.2" y="241" rx="2" width="12" height="48" fill="url(#bar)" class="bar" style="animation-delay:728ms"><title>2026-12-16 · 53</title></rect>
 <rect x="509.9" y="286" rx="2" width="12" height="3" fill="#415474" class="bar" style="animation-delay:756ms"><title>2026-12-17 · 0</title></rect>
 <rect x="527.5999999999999" y="284" rx="2" width="12" height="5" fill="url(#bar)" class="bar" style="animation-delay:784ms"><title>2026-12-18 · 2</title></rect>
-<rect x="545.3" y="284" rx="2" width="12" height="5" fill="url(#bar)" class="bar" style="animation-delay:812ms"><title>2026-12-19 · 4</title></rect>
-  </g>
-  <g transform="translate(0 340)">
-  <use href="#panel"/>
-  <path id="flame" fill="url(#fire)" d="M47 22C51 36 30 39 35 55C39 67 59 67 64 55Q69 43 59 35Q60 43 54 44Q59 34 47 22M49 46Q60 57 50 61Q40 59 49 46" fill-rule="evenodd"/>
-  <text x="82" y="55" font-size="31" fill="#f4f9ff" font-weight="700" text-anchor="start">Streaks</text>
-  <text x="557" y="53" font-size="20" fill="#b8a7ff" font-weight="700" text-anchor="end">365 DAYS</text>
-  <path d="M32 78H558 M32 215H558 M295 99V194" stroke="#334864"/>
-  <text x="32" y="111" font-size="24" fill="#b4c6df" font-weight="400" text-anchor="start">Current</text><text x="32" y="166" font-size="52" fill="#72fce0" font-weight="700" text-anchor="start">2 days</text><text x="32" y="199" font-size="21" fill="#b4c6df" font-weight="400" text-anchor="start">Dec 18 – Dec 19</text><text x="327" y="111" font-size="24" fill="#b4c6df" font-weight="400" text-anchor="start">Longest</text><text x="327" y="166" font-size="52" fill="#b8a7ff" font-weight="700" text-anchor="start">16 days</text><text x="327" y="199" font-size="21" fill="#b4c6df" font-weight="400" text-anchor="start">Dec 1 – Dec 16</text>
-  <text x="32" y="244" font-size="20" fill="#b4c6df" font-weight="400" text-anchor="start">Last 14 days</text>
-  <g transform="translate(44 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-06 · 2</title></g>
-<g transform="translate(82.5 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-07 · 4</title></g>
-<g transform="translate(121 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-08 · 10</title></g>
-<g transform="translate(159.5 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-09 · 6</title></g>
-<g transform="translate(198 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-10 · 9</title></g>
-<g transform="translate(236.5 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-11 · 7</title></g>
-<g transform="translate(275 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-12 · 7</title></g>
-<g transform="translate(313.5 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-13 · 5</title></g>
-<g transform="translate(352 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-14 · 9</title></g>
-<g transform="translate(390.5 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-15 · 7</title></g>
-<g transform="translate(429 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-16 · 53</title></g>
-<g transform="translate(467.5 273)">
-    <circle r="14" fill="#1a2843" stroke="none" stroke-width="3"/>
-    
-    <title>2026-12-17 · 0</title></g>
-<g transform="translate(506 273)">
-    <circle r="14" fill="url(#on)" stroke="none" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-18 · 2</title></g>
-<g transform="translate(544.5 273)">
-    <circle r="14" fill="url(#on)" stroke="#72fce0" stroke-width="3"/>
-    <path d="M-6 0l4 4 8-9" fill="none" stroke="#0c1a34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <title>2026-12-19 · 4</title></g>
-  </g></svg>
+<rect x="545.3" y="283" rx="2" width="12" height="6" fill="url(#bar)" class="bar" style="animation-delay:812ms"><title>2026-12-19 · 7</title></rect>
+  </g></g></svg>
