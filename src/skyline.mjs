@@ -90,7 +90,10 @@ text{font-family:monospace;font-size:21px;fill:#b9cfe7}
 <rect width="1200" height="${height}" rx="22" fill="url(#grid)"/>
 <text class="title" x="46" y="60">Contribution skyline</text>
 <text x="46" y="96">${range}</text>
-<text class="mint" x="1154" y="58" text-anchor="end">${summary}</text>
+<rect x="902" y="28" width="252" height="56" rx="16" fill="#72fce0"/>
+<text x="932" y="64" style="font:700 25px Arial,sans-serif;fill:#081426">Explore in 3D</text>
+<path d="M1100 66l20-20m-19 0h19v19" stroke="#081426" stroke-width="3" fill="none"/>
+<text class="mint" x="430" y="59">${summary}</text>
 <g transform="translate(0 ${shift})">
 ${bars.join('\n')}
 ${labels.join('\n')}

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribution skyline · Aasim-T</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#72fce0;--muted:#afc5e1;--line:#273a54}
+body{background:#060c18;color:#f3f8ff;margin:0;font:16px/1.5 Arial,sans-serif}
+main{width:min(1220px,92%);margin:auto}
+header,.heading,.facts,.day,footer,.range,.zoom,.legend,nav{display:flex;align-items:center;gap:14px}
+header,.heading,footer,.day{justify-content:space-between;flex-wrap:wrap}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+a,button{color:inherit;text-decoration:none}
+header,footer,.range,.legend,#date,.zoom,.facts{font:14px/1.5 Consolas,monospace}
+header b,a:hover,em,#count{color:var(--mint);font-style:normal}
+header b{font-size:18px}
+.heading{padding:28px 0 22px}
+h1{margin:0 0 10px;font-size:clamp(30px,4.2vw,58px);letter-spacing:-.055em;line-height:1.05}
+.facts{color:var(--muted);flex-wrap:wrap;gap:6px 18px}
+section{border:1px solid var(--line);border-radius:22px;background:#0a1426;overflow:hidden}
+.range,.zoom{padding:4px;gap:3px;background:#0c192e;border-radius:14px;border:1px solid var(--line)}
+button{background:none;border:0;padding:9px 14px;font:inherit;min-height:42px;cursor:pointer;border-radius:10px}
+button:hover{background:#1e3652}
+button[aria-pressed=true]{background:var(--mint);color:#061825;font-weight:700}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}
+#stage{position:relative;isolation:isolate;background:radial-gradient(ellipse at 56% 48%,#112e4b,transparent 72%),radial-gradient(#81d8ff23 1px,transparent 1px) 0 0/26px 26px,#060e1d;overflow:hidden}
+canvas{display:block;width:100%;height:clamp(345px,48vh,570px);cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+.legend,.zoom{position:absolute;bottom:14px}
+.legend{left:22px;font-size:13px;gap:5px;color:var(--muted);pointer-events:none}
+i{height:13px;width:13px;border-radius:3px;background:var(--c)}
+.zoom{right:14px;top:14px;bottom:auto}
+.zoom button{min-width:40px;padding:7px 10px;line-height:1}
+.zoom button:not(:last-child){font:22px Arial}
+#tip,#labels span{position:absolute;top:0;left:0;pointer-events:none;white-space:nowrap}
+#tip{background:#071521ef;border:1px solid var(--mint);border-radius:9px;box-shadow:0 5px 18px #020a1680;padding:6px 11px;font:600 14px/1.5 Arial,sans-serif}
+#labels span{font:13px Consolas,monospace;color:var(--muted);text-shadow:0 1px 5px #030a16}
+.day{border-top:1px solid var(--line);padding:16px 22px}
+.day button{border:1px solid #37526f;font-weight:600}
+.day nav button{font:24px/1 Arial;padding:5px;min-width:42px}
+#date{min-width:162px;text-align:center}
+#count{font-size:22px;letter-spacing:-.03em}
+footer{padding:18px 0;color:var(--muted)}
+#message{text-align:center;padding:40px 12px;margin:0}
+#fallback{width:100%}
+[hidden]{display:none!important}
+@media(max-width:700px){
+  header{padding:14px 0}nav{gap:10px}header,footer,.facts{font-size:12px}
+  .heading{padding:20px 0 16px}.facts{gap:4px 10px}
+  .range{width:100%}.range button{flex:1;padding:6px 2px}
+  .legend{display:none}.zoom{right:50%;top:auto;bottom:14px;transform:translateX(50%)}
+  canvas{height:clamp(320px,45vh,440px)}
+  .day{padding:14px;justify-content:center;gap:12px 16px}
+  .day nav{width:100%;justify-content:space-between}
+  #count{font-size:18px}.day>button{padding:8px;font-size:14px}
+  #tip{font-size:12px;padding:5px 8px}
+}
+</style>
+<main>
+<header><a href="https://github.com/Aasim-T"><b>∕∕ Aasim-T</b></a><nav><a href="./">Portfolio</a><a href="https://github.com/Aasim-T/Aasim-T">Source ↗</a></nav></header>
+<div class="heading">
+  <div><h1>Contribution skyline<em>.</em></h1>
+  <div class="facts"><span id="dates"></span><em id="total"></em></div></div>
+  <div class="range" role="group" aria-label="Date range" hidden>
+    <button value="30">30 days</button><button value="90">90 days</button><button value="365">1 year</button>
+  </div>
+</div>
+<section aria-label="Interactive contribution calendar">
+  <p id="message" role="status">Loading GitHub activity…</p>
+  <img hidden id="fallback" alt="Contribution skyline for the past 365 days">
+  <div id="stage" hidden>
+    <canvas tabindex="0" aria-label="3D contribution graph. Use arrow keys to browse days and weeks, plus and minus to zoom, and R to reset." aria-describedby="hint"></canvas>
+    <div id="labels" aria-hidden="true"></div>
+    <div id="tip" aria-hidden="true"></div>
+    <div class="legend">Less <i style="--c:#274262"></i><i style="--c:#997bff"></i><i style="--c:#729bff"></i><i style="--c:#45cbff"></i><i style="--c:#34e7e5"></i><i style="--c:#94ffe2"></i> More</div>
+    <div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="reset">Reset</button></div>
+  </div>
+  <div class="day" hidden>
+    <nav aria-label="Select a date"><button id="prev" aria-label="Previous day">‹</button><span id="date"></span><button id="next" aria-label="Next day">›</button></nav>
+    <strong id="count"></strong>
+    <button id="peak">Jump to peak</button>
+    <span role="status" id="announcement" style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden"></span>
+  </div>
+</section>
+<footer><span id="hint">Drag to rotate · Scroll or pinch to zoom · Select a block to inspect a day</span><a href="https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml">Data updates ↗</a></footer>
+</main>
+<script src="skyline.js"></script>
+</html>

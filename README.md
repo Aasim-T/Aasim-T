@@ -16,7 +16,9 @@ I’m **Aasim**, a Computer Science and Engineering student at **LICET, Chennai*
   </picture>
 </a>
 
-<a href="https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/skyline.svg" alt="3D contribution skyline for the past year. Each block is a day and taller blocks represent more GitHub contributions. Open the refresh history."></a>
+<a href="https://aasim-t.github.io/Aasim-T/skyline.html"><img width="100%" src="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/skyline.svg" alt="3D contribution skyline for the past year. Each block is a day and taller blocks represent more GitHub contributions. Open the interactive 3D view."></a>
+
+<p align="center"><a href="https://aasim-t.github.io/Aasim-T/skyline.html"><strong>Explore my contributions in 3D ↗</strong></a> · Rotate, zoom and select a day</p>
 
 ## Tech stack
 
@@ -46,10 +48,12 @@ I’m **Aasim**, a Computer Science and Engineering student at **LICET, Chennai*
 
 The [Three.js scene](https://github.com/Aasim-T/Aasim-T/blob/main/src/knot.js) wraps a tube around a trefoil curve. A shader draws strands along the surface. The SVG banner rotates a rendered frame while CSS types the introduction. Drag the knot in the [interactive version](https://aasim-t.github.io/Aasim-T/) or focus it and use the arrow keys.
 
-The [refresh workflow](https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml) runs twice a day. It reads GitHub’s contribution calendar and public repository count, then publishes the graphics to the [activity branch](https://github.com/Aasim-T/Aasim-T/tree/activity). A failed refresh leaves the last successful images in place.
+The [refresh workflow](https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml) runs twice a day. It reads GitHub’s contribution calendar and public repository count, then publishes the graphics and [daily counts](https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/calendar.json) to the [activity branch](https://github.com/Aasim-T/Aasim-T/tree/activity). A failed refresh leaves the last successful images in place.
 
-- The activity panel and skyline cover the same 365 calendar dates. The repository count includes public forks.
+- The activity panel and skyline use the same 365 calendar dates. The [interactive skyline](https://aasim-t.github.io/Aasim-T/skyline.html) opens on the last 90 days on small screens. Select **1 year** to see the full calendar. The repository count includes public forks.
 - Each tower represents one day. Its height scales with the square root of the contribution count so quieter days remain visible.
+
+Drag to orbit, pinch or scroll to zoom, and tap a block to see its date and contribution count. With the graph focused, use the arrow keys to step through dates and **R** to reset the view.
 
 To rebuild the artwork, use PowerShell with Node.js 24 and Chrome installed.
 
