@@ -4,8 +4,6 @@
 <radialGradient id="bg" cx=".75" cy=".5" r=".48"><stop stop-color="#71c9ff" stop-opacity=".21"/><stop offset="1" stop-color="#71c9ff" stop-opacity="0"/></radialGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#71c9ff" opacity=".21"/></pattern>
 <style>@media(prefers-reduced-motion:no-preference){
-.lit{animation:light 4s linear infinite}
-@keyframes light{0%,100%{opacity:1}25%,75%{opacity:.18}}
 .packet{animation:move 5s linear infinite}
 @keyframes move{to{stroke-dashoffset:-280}}
 ellipse.packet{animation-name:orbit}

@@ -27,17 +27,17 @@ I’m **Aasim**, a Computer Science and Engineering student at **LICET, Chennai*
 
 ## Selected projects
 
-<a href="https://github.com/Aasim-T/SympoApp"><img width="100%" src="./img/project-1.svg" alt="XPLORE’26 · Event platform · Next.js and Azure · View source"></a>
+<a href="https://github.com/Aasim-T/MigrantConnect---Niral"><img width="100%" src="./img/project-1.svg" alt="MigrantConnect · Jobs and wages · Next.js and TypeScript · View source"></a>
 
-[SympoApp](https://github.com/Aasim-T/SympoApp) serves four college events from one Next.js app. The subdomain routes participants to the treasure hunt, CTF, coding contest or quiz.
+[MigrantConnect](https://github.com/Aasim-T/MigrantConnect---Niral) helps migrant workers in Tamil Nadu find jobs that match their skills. Workers and employers can both see days worked, wages due and payments made.
 
 <a href="https://github.com/Aasim-T/Technoax"><img width="100%" src="./img/project-2.svg" alt="Technoax · Media authenticity · FastAPI and React · View source"></a>
 
 [Technoax](https://github.com/Aasim-T/Technoax) pairs authenticity scores with explanations so people can inspect why a model flagged a video, audio clip or text.
 
-<a href="https://github.com/Aasim-T/zk-age-verify"><img width="100%" src="./img/project-3.svg" alt="zk-age-verify · Zero-knowledge proof · Circom and Solidity · View source"></a>
+<a href="https://github.com/Aasim-T/sheproof"><img width="100%" src="./img/project-3.svg" alt="SheProof · File integrity · React and Solidity · View source"></a>
 
-[zk-age-verify](https://github.com/Aasim-T/zk-age-verify) uses fictional data to demonstrate how someone can prove they’re at least 18 without revealing their birth year.
+[SheProof](https://github.com/Aasim-T/sheproof) records a file’s hash and timestamp on the blockchain. Anyone with a copy can check whether it matches the original record.
 
 [Browse all repositories →](https://github.com/Aasim-T?tab=repositories)
 

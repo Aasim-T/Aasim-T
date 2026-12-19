@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="184" viewBox="0 0 960 184">
-<title>XPLORE’26 · Event platform · Next.js  /  Azure</title>
+<title>MigrantConnect · Jobs and wages · Next.js  /  TypeScript</title>
 <defs>
 <radialGradient id="bg" cx=".75" cy=".5" r=".48"><stop stop-color="#72fce0" stop-opacity=".21"/><stop offset="1" stop-color="#72fce0" stop-opacity="0"/></radialGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#72fce0" opacity=".21"/></pattern>
 <style>@media(prefers-reduced-motion:no-preference){
-.lit{animation:light 4s linear infinite}
-@keyframes light{0%,100%{opacity:1}25%,75%{opacity:.18}}
 .packet{animation:move 5s linear infinite}
 @keyframes move{to{stroke-dashoffset:-280}}
 ellipse.packet{animation-name:orbit}
@@ -19,29 +17,21 @@ ellipse.packet{animation-name:orbit}
 <rect width="960" height="184" rx="18" fill="#081325"/>
 <rect width="960" height="184" rx="18" fill="url(#bg)"/>
 <rect x="480" width="480" height="184" rx="18" fill="url(#grid)"/>
-<text x="33" y="45" font-family="monospace" font-size="21" fill="#72fce0" letter-spacing="1.5">01 / EVENT PLATFORM</text>
-<text x="31" y="106" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#f5f9ff">XPLORE’26</text>
-<text x="34" y="151" font-family="Arial,sans-serif" font-size="26" fill="#bdd1ed">Next.js  /  Azure</text>
-<g transform="translate(725 94)">
-<path d="M-176 0H-90L0-46 90 0 0 46-90 0H130" stroke="#459b9e" stroke-width="2" fill="none"/>
-<path class="packet" d="M-176 0H-90L0-46 90 0 0 46-90 0" stroke="#acfff2" stroke-width="3" fill="none" stroke-dasharray="20 120"/>
-<g transform="translate(0 -46)">
-  <path d="M-37 0v9l37 18 37-18V0" fill="#0f827d"/><path d="M-37 0v9l37 18v-9Z" fill="#085568"/>
-  <path d="M0-18 37 0 0 18-37 0Z" fill="#0c4755" stroke="#72fce0" stroke-width="1.7"/>
-  <path class="lit" style="animation-delay:-0s" d="M0-11 23 0 0 11-23 0Z" fill="#72fce0"/>
-</g><g transform="translate(-90 0)">
-  <path d="M-37 0v9l37 18 37-18V0" fill="#0f827d"/><path d="M-37 0v9l37 18v-9Z" fill="#085568"/>
-  <path d="M0-18 37 0 0 18-37 0Z" fill="#0c4755" stroke="#72fce0" stroke-width="1.7"/>
-  <path class="lit" style="animation-delay:-1s" d="M0-11 23 0 0 11-23 0Z" fill="#72fce0"/>
-</g><g transform="translate(90 0)">
-  <path d="M-37 0v9l37 18 37-18V0" fill="#0f827d"/><path d="M-37 0v9l37 18v-9Z" fill="#085568"/>
-  <path d="M0-18 37 0 0 18-37 0Z" fill="#0c4755" stroke="#72fce0" stroke-width="1.7"/>
-  <path class="lit" style="animation-delay:-2s" d="M0-11 23 0 0 11-23 0Z" fill="#72fce0"/>
-</g><g transform="translate(0 46)">
-  <path d="M-37 0v9l37 18 37-18V0" fill="#0f827d"/><path d="M-37 0v9l37 18v-9Z" fill="#085568"/>
-  <path d="M0-18 37 0 0 18-37 0Z" fill="#0c4755" stroke="#72fce0" stroke-width="1.7"/>
-  <path class="lit" style="animation-delay:-3s" d="M0-11 23 0 0 11-23 0Z" fill="#72fce0"/>
+<text x="33" y="45" font-family="monospace" font-size="21" fill="#72fce0" letter-spacing="1.5">01 / JOBS AND WAGES</text>
+<text x="31" y="106" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#f5f9ff">MigrantConnect</text>
+<text x="34" y="151" font-family="Arial,sans-serif" font-size="26" fill="#bdd1ed">Next.js  /  TypeScript</text>
+<g transform="translate(718 92)" stroke="#72fce0" stroke-width="3" stroke-linejoin="round">
+<path d="M-118 0H118" opacity=".4"/>
+<path class="packet" d="M-118 0H118" stroke="#d4fff7" stroke-dasharray="20 50"/>
+<g fill="#10383e">
+<circle cx="-120" r="32"/><circle cx="120" r="32"/>
+<path d="M-21-28V-47H21V-28" fill="none" stroke-width="7"/>
+<rect x="-56" y="-29" width="112" height="76" rx="10"/>
+<path d="M-56-19Q-56-29-46-29H46Q56-29 56-19V-2L0 14-56-2Z" fill="#176967"/>
 </g>
-<circle r="7" fill="#72fce0"/></g>
+<rect x="-7" y="6" width="14" height="15" rx="2" fill="#72fce0"/>
+<circle cx="-120" cy="-8" r="9" fill="#72fce0"/>
+<path d="M-138 16Q-120-8-102 16" fill="#72fce0"/>
+<path d="M110-15H132M110-6H132M111-15Q135-15 120 2Q117 4 111 4L126 19" fill="none" stroke-linecap="round"/></g>
 <path d="M901 57l24-24m-22 0h22v22" fill="none" stroke="#72fce0" stroke-width="3"/>
 </svg>

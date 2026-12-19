@@ -17,17 +17,20 @@ for(const [id,title,color,shape] of buttons){
 </svg>\n`)
 }
 
-// The illustrations reference host routing, an audio waveform, and an age proof.
-const tile = (x,y,i)=>`<g transform="translate(${x} ${y})">
-  <path d="M-37 0v9l37 18 37-18V0" fill="#0f827d"/><path d="M-37 0v9l37 18v-9Z" fill="#085568"/>
-  <path d="M0-18 37 0 0 18-37 0Z" fill="#0c4755" stroke="#72fce0" stroke-width="1.7"/>
-  <path class="lit" style="animation-delay:-${i}s" d="M0-11 23 0 0 11-23 0Z" fill="#72fce0"/>
-</g>`
-const router = `<g transform="translate(725 94)">
-<path d="M-176 0H-90L0-46 90 0 0 46-90 0H130" stroke="#459b9e" stroke-width="2" fill="none"/>
-<path class="packet" d="M-176 0H-90L0-46 90 0 0 46-90 0" stroke="#acfff2" stroke-width="3" fill="none" stroke-dasharray="20 120"/>
-${tile(0,-46,0)}${tile(-90,0,1)}${tile(90,0,2)}${tile(0,46,3)}
-<circle r="7" fill="#72fce0"/></g>`
+// Shared work and wage records, a media waveform, and a verified file.
+const jobs = `<g transform="translate(718 92)" stroke="#72fce0" stroke-width="3" stroke-linejoin="round">
+<path d="M-118 0H118" opacity=".4"/>
+<path class="packet" d="M-118 0H118" stroke="#d4fff7" stroke-dasharray="20 50"/>
+<g fill="#10383e">
+<circle cx="-120" r="32"/><circle cx="120" r="32"/>
+<path d="M-21-28V-47H21V-28" fill="none" stroke-width="7"/>
+<rect x="-56" y="-29" width="112" height="76" rx="10"/>
+<path d="M-56-19Q-56-29-46-29H46Q56-29 56-19V-2L0 14-56-2Z" fill="#176967"/>
+</g>
+<rect x="-7" y="6" width="14" height="15" rx="2" fill="#72fce0"/>
+<circle cx="-120" cy="-8" r="9" fill="#72fce0"/>
+<path d="M-138 16Q-120-8-102 16" fill="#72fce0"/>
+<path d="M110-15H132M110-6H132M111-15Q135-15 120 2Q117 4 111 4L126 19" fill="none" stroke-linecap="round"/></g>`
 const wave = Array.from({length:59},(_,i)=>{
   const height= (5+60*Math.sin(Math.PI*i/58)**2*(.5+.5*Math.sin(i*.31)))*(.35+.65*Math.abs(Math.sin(i*12.456)))
   return `<path class="wave" d="M${536+i*5.7} ${94-height}v${2*height}" style="animation-delay:-${(i*.13).toFixed(2)}s" stroke="${i%4===0?'#9beaff':'#54acff'}"/>`
@@ -40,9 +43,9 @@ const proof = `<g transform="translate(720 92)">
 <path class="check" d="M-16 0-4 12 18-12" stroke="#dcccff" stroke-width="6" stroke-linecap="round" fill="none" stroke-linejoin="round"/>
 </g>`
 const projects = [
-  ['XPLORE’26','Event platform','Next.js  /  Azure','#72fce0',router],
+  ['MigrantConnect','Jobs and wages','Next.js  /  TypeScript','#72fce0',jobs],
   ['Technoax','Media authenticity','FastAPI  /  React','#71c9ff','<g stroke-width="3.7" stroke-linecap="round">'+wave+'</g>'],
-  ['zk-age-verify','Zero-knowledge proof','Circom  /  Solidity','#bfa5ff',proof]
+  ['SheProof','File integrity','React  /  Solidity','#bfa5ff',proof]
 ]
 projects.forEach(([name,area,tech,color,art],i)=>{
   writeFileSync('img/project-'+(i+1)+'.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="960" height="184" viewBox="0 0 960 184">
@@ -51,8 +54,6 @@ projects.forEach(([name,area,tech,color,art],i)=>{
 <radialGradient id="bg" cx=".75" cy=".5" r=".48"><stop stop-color="${color}" stop-opacity=".21"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="${color}" opacity=".21"/></pattern>
 <style>@media(prefers-reduced-motion:no-preference){
-.lit{animation:light 4s linear infinite}
-@keyframes light{0%,100%{opacity:1}25%,75%{opacity:.18}}
 .packet{animation:move 5s linear infinite}
 @keyframes move{to{stroke-dashoffset:-280}}
 ellipse.packet{animation-name:orbit}

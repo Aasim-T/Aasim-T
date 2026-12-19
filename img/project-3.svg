@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="184" viewBox="0 0 960 184">
-<title>zk-age-verify · Zero-knowledge proof · Circom  /  Solidity</title>
+<title>SheProof · File integrity · React  /  Solidity</title>
 <defs>
 <radialGradient id="bg" cx=".75" cy=".5" r=".48"><stop stop-color="#bfa5ff" stop-opacity=".21"/><stop offset="1" stop-color="#bfa5ff" stop-opacity="0"/></radialGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#bfa5ff" opacity=".21"/></pattern>
 <style>@media(prefers-reduced-motion:no-preference){
-.lit{animation:light 4s linear infinite}
-@keyframes light{0%,100%{opacity:1}25%,75%{opacity:.18}}
 .packet{animation:move 5s linear infinite}
 @keyframes move{to{stroke-dashoffset:-280}}
 ellipse.packet{animation-name:orbit}
@@ -19,9 +17,9 @@ ellipse.packet{animation-name:orbit}
 <rect width="960" height="184" rx="18" fill="#081325"/>
 <rect width="960" height="184" rx="18" fill="url(#bg)"/>
 <rect x="480" width="480" height="184" rx="18" fill="url(#grid)"/>
-<text x="33" y="45" font-family="monospace" font-size="21" fill="#bfa5ff" letter-spacing="1.5">03 / ZERO-KNOWLEDGE PROOF</text>
-<text x="31" y="106" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#f5f9ff">zk-age-verify</text>
-<text x="34" y="151" font-family="Arial,sans-serif" font-size="26" fill="#bdd1ed">Circom  /  Solidity</text>
+<text x="33" y="45" font-family="monospace" font-size="21" fill="#bfa5ff" letter-spacing="1.5">03 / FILE INTEGRITY</text>
+<text x="31" y="106" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#f5f9ff">SheProof</text>
+<text x="34" y="151" font-family="Arial,sans-serif" font-size="26" fill="#bdd1ed">React  /  Solidity</text>
 <g transform="translate(720 92)">
 <g transform="rotate(-12)"><ellipse rx="155" ry="35" stroke="#795dbc" fill="none"/><ellipse class="packet" rx="155" ry="35" stroke="#e4d6ff" stroke-width="3" stroke-dasharray="8 318" fill="none"/></g>
 <path d="M-62-30 0-64 62-30V32L0 65-62 32Z" fill="#4c399d" stroke="#c0a5ff" stroke-width="2"/>
