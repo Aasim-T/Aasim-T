@@ -1,11 +1,10 @@
 const colors = [
-  // Roof, sunlit face and shaded face, from inactive to peak activity.
-  ['#19314c', '#13263c', '#0e1a30'],
-  ['#997bff', '#7352dc', '#422584'],
-  ['#729bff', '#3d66ee', '#203b9a'],
-  ['#45cbff', '#098de8', '#154497'],
-  ['#34e7e5', '#04aebd', '#086588'],
-  ['#94ffe2', '#13d8b2', '#087e95']
+  ['#193755','#102b46','#0c233d'],
+  ['#517596','#1b3d5c','#102944'],
+  ['#7297b8','#254b6b','#143451'],
+  ['#94b7d5','#305879','#193958'],
+  ['#b4d1e9','#386487','#1b4163'],
+  ['#edf7ff','#48769b','#214869']
 ]
 
 const dateLabel = date => new Date(date).toLocaleDateString('en-GB', {
@@ -41,12 +40,11 @@ export function skyline(days) {
       const height = 3 + Math.round(155 * strength)
       const [roof, light, shadow] = colors[level]
       top = Math.min(top, y(w, r) - height)
-      const shine = count ? `<use xlink:href="#roof" class="glint" style="animation-delay:${w * 82 - 6000}ms"/>` : ''
-      bars.push(`<g transform="translate(${x(w, r)} ${y(w, r) - height})">
+      bars.push(`<g stroke="${count ? '#c9e4fa' : '#456785'}" stroke-width="1.1" stroke-linejoin="round" transform="translate(${x(w, r)} ${y(w, r) - height})">
 <title>${date} · ${count}</title>
 <path fill="${shadow}" d="M17 1.35l-10 13v${height}l10 -13Z"/>
-<path fill="${level ? `url(#wall${level})` : light}" d="M-10 13l17 1.35v${height}l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="${roof}"/>${shine}</g>`)
+<path fill="${light}" d="M-10 13l17 1.35v${height}l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="${roof}"/></g>`)
       if (date.endsWith('-01')) {
         const month = new Date(date).toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' })
         labels.push(`<text x="${x(w, 7) + 3}" y="${y(w, 7) + 35}" text-anchor="middle">${month}</text>`)
@@ -57,47 +55,24 @@ export function skyline(days) {
     const row = i * 2 + 1
     labels.push(`<text x="${x(0, row) - 60}" y="${y(0, row) + 12}">${name}</text>`)
   }
-  const legend = colors.map(([color], i) =>
-    `<rect x="${176 + i * 30}" y="429" width="22" height="22" rx="5" fill="${color}"/>`
-  ).join('')
-
   // Keep the tallest tower clear of the heading without wasting space in quiet years.
-  const shift = 125 - top
+  const shift = 90 - top
   const height = 490 + shift
-  const walls = colors.map(([, light, shadow], i) =>
-    `<linearGradient id="wall${i}" x2="0" y2="1"><stop stop-color="${light}"/><stop offset="1" stop-color="${shadow}"/></linearGradient>`
-  ).join('\n')
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="${height}" viewBox="0 0 1200 ${height}" role="img">
 <title>Contribution skyline · ${range}</title>
 <desc>Each block represents one day. Taller blocks mean more contributions. ${summary}.</desc>
 <defs>
-${walls}
-<radialGradient id="sky" cx=".57" cy=".55" r=".6"><stop stop-color="#10365a"/><stop offset="1" stop-color="#060c18"/></radialGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#84bcff" opacity=".09"/><circle r="1.5" fill="#91eaff" opacity=".23"/></pattern>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#284867"/></pattern>
 <path id="roof" d="M0 0l17 1.35 -10 13 -17 -1.35Z"/>
-<style>
-text{font-family:monospace;font-size:21px;fill:#b9cfe7}
-.title{font:700 36px Arial,sans-serif;letter-spacing:-1px;fill:#f4f8ff}
-.mint{fill:#72fce0}
-.glint{fill:white;opacity:0}
-@media(prefers-reduced-motion:no-preference){
-  .glint{animation:sweep 8s linear infinite}
-  @keyframes sweep{0%,10%,100%{opacity:0}5%{opacity:.65}}
-}
-</style>
+<style>text{font-family:monospace;font-size:21px;fill:#c9e4fa}</style>
 </defs>
-<rect width="1200" height="${height}" rx="22" fill="url(#sky)"/>
-<rect width="1200" height="${height}" rx="22" fill="url(#grid)"/>
-<text class="title" x="46" y="60">Contribution skyline</text>
-<text x="46" y="96">${range}</text>
-<rect x="902" y="28" width="252" height="56" rx="16" fill="#72fce0"/>
-<text x="932" y="64" style="font:700 25px Arial,sans-serif;fill:#081426">Explore in 3D</text>
-<path d="M1100 66l20-20m-19 0h19v19" stroke="#081426" stroke-width="3" fill="none"/>
-<text class="mint" x="430" y="59">${summary}</text>
+<rect width="100%" height="100%" fill="#0c233d"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<text x="40" y="51">${range}</text>
+<text x="1160" y="51" text-anchor="end">${summary}</text>
 <g transform="translate(0 ${shift})">
 ${bars.join('\n')}
 ${labels.join('\n')}
-<text x="158" y="448" text-anchor="end">Less</text>${legend}<text x="366" y="448">More</text>
 </g>
 </svg>\n`
 }
