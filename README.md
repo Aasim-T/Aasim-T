@@ -1,59 +1,35 @@
-<a href="https://aasim-t.github.io/Aasim-T/"><img src="./hero.svg" width="100%" alt="Mohammed Aasim T.A. · Full-stack development, explainable AI and privacy · Chennai, India. Open the interactive Three.js portfolio."></a>
+# Mohammed Aasim T.A.
 
-<p align="center">
-  <a href="https://aasim-t.github.io/Aasim-T/"><img width="24%" src="./img/3d.svg" alt="View in 3D"></a>
-  <a href="https://linkedin.com/in/mohammed-aasim-t"><img width="24%" src="./img/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:mohammedaasimb.e@gmail.com"><img width="24%" src="./img/email.svg" alt="Email"></a>
-  <a href="https://leetcode.com/u/M-Aasim/"><img width="24%" src="./img/leetcode.svg" alt="LeetCode"></a>
-</p>
+I’m Aasim. I study Computer Science and Engineering at LICET in Chennai. I build web apps, and I’m especially interested in what happens between a model making a prediction and someone acting on it.
 
-I’m **Aasim**, a Computer Science and Engineering student at **LICET, Chennai**. I build full-stack applications and explore explainable AI and privacy at hackathons. I’m especially interested in how people can check what software tells them.
+[Email](mailto:mohammedaasimb.e@gmail.com) · [LinkedIn](https://linkedin.com/in/mohammed-aasim-t) · [LeetCode](https://leetcode.com/u/M-Aasim/) · [3D portfolio](https://aasim-t.github.io/Aasim-T/)
 
-<a href="https://github.com/Aasim-T?tab=repositories">
-  <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/stats-mobile.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/stats.svg" alt="GitHub activity over the past 365 days, active days, public repositories and a 30-day chart">
-  </picture>
-</a>
+## Projects
 
-<a href="https://aasim-t.github.io/Aasim-T/skyline.html"><img width="100%" src="https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/skyline.svg" alt="3D contribution skyline for the past year. Each block is a day and taller blocks represent more GitHub contributions. Open the interactive 3D view."></a>
+### [Aran](https://github.com/Aasim-T/Aran)
 
-<p align="center"><a href="https://aasim-t.github.io/Aasim-T/skyline.html"><strong>Explore my contributions in 3D ↗</strong></a> · Rotate, zoom and select a day</p>
+In this drone delivery simulator, a clear drop zone at takeoff doesn’t guarantee a clear drop zone at delivery. Aran checks again before releasing the parcel.
 
-## Tech stack
+The [Solidity policy](https://github.com/Aasim-T/Aran/blob/main/src/blackbox/ReleasePolicy.sol) ignores expired camera reports. The [demo](https://github.com/Aasim-T/Aran/blob/main/DEMO.md) shows two runs, one with a clear drop zone and one with a person in it.
 
-<picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Aasim-T/Aasim-T/main/img/stack-mobile.svg">
-  <img src="./img/stack.svg" width="100%" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Three.js, Node.js, Express, FastAPI, Java, PostgreSQL, MongoDB, Python, TensorFlow, scikit-learn, Solidity, Hardhat and Git">
-</picture>
+### [Technoax](https://github.com/Aasim-T/Technoax)
 
-## Selected projects
+Technoax looks for signs of manipulation in video, audio and text. For video, the [FastAPI endpoint](https://github.com/Aasim-T/Technoax/blob/main/backend-video/api/analyze_video.py) returns the risk score alongside the frame count, blur, brightness and face detections.
 
-<a href="https://github.com/Aasim-T/MigrantConnect---Niral"><img width="100%" src="./img/project-1.svg" alt="MigrantConnect · Jobs and wages · Next.js and TypeScript · View source"></a>
+### [Zero-knowledge age check](https://github.com/Aasim-T/zk-age-verify)
 
-[MigrantConnect](https://github.com/Aasim-T/MigrantConnect---Niral) helps migrant workers in Tamil Nadu find jobs that match their skills. Workers and employers can both see days worked, wages due and payments made.
+A small experiment in keeping a birth year private. The [Circom circuit](https://github.com/Aasim-T/zk-age-verify/blob/main/circuits/ageProof.circom) checks `birthYear + 18 ≤ currentYear`. It uses fictional data and only compares years, so it can’t tell whether someone has had their birthday yet.
 
-<a href="https://github.com/Aasim-T/Technoax"><img width="100%" src="./img/project-2.svg" alt="Technoax · Media authenticity · FastAPI and React · View source"></a>
+## My GitHub activity in 3D
 
-[Technoax](https://github.com/Aasim-T/Technoax) pairs authenticity scores with explanations so people can inspect why a model flagged a video, audio clip or text.
+[![A year of GitHub contributions drawn as a skyline. Each tower represents one day.](https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/skyline.svg)](https://aasim-t.github.io/Aasim-T/skyline.html)
 
-<a href="https://github.com/Aasim-T/sheproof"><img width="100%" src="./img/project-3.svg" alt="SheProof · File integrity · React and Solidity · View source"></a>
-
-[SheProof](https://github.com/Aasim-T/sheproof) records a file’s hash and timestamp on the blockchain. Anyone with a copy can check whether it matches the original record.
-
-[Browse all repositories →](https://github.com/Aasim-T?tab=repositories)
+Each tower is one day. I scaled the heights by the square root of the contribution count so quieter days still show up. [Pick a day in the skyline](https://aasim-t.github.io/Aasim-T/skyline.html) or [see how I built it with Three.js](https://github.com/Aasim-T/Aasim-T/blob/main/src/viewer.js).
 
 <details>
-<summary>How the profile works</summary>
+<summary>Build the skyline and portfolio locally</summary>
 
-The [Three.js scene](https://github.com/Aasim-T/Aasim-T/blob/main/src/knot.js) wraps a tube around a trefoil curve. A shader draws strands along the surface. The SVG banner rotates a rendered frame while CSS types the introduction. Drag the knot in the [interactive version](https://aasim-t.github.io/Aasim-T/) or focus it and use the arrow keys.
-
-The [refresh workflow](https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml) runs twice a day. It reads GitHub’s contribution calendar and public repository count, then publishes the graphics and [daily counts](https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/calendar.json) to the [activity branch](https://github.com/Aasim-T/Aasim-T/tree/activity). A failed refresh leaves the last successful images in place.
-
-- The activity panel and skyline use the same 365 calendar dates. The [interactive skyline](https://aasim-t.github.io/Aasim-T/skyline.html) opens on the last 90 days on small screens. Select **1 year** to see the full calendar. The repository count includes public forks.
-- Each tower represents one day. Its height scales with the square root of the contribution count so quieter days remain visible.
-
-Drag to orbit, pinch or scroll to zoom, and tap a block to see its date and contribution count. With the graph focused, use the arrow keys to step through dates and **R** to reset the view.
+The [portfolio](https://aasim-t.github.io/Aasim-T/) uses a [trefoil knot](https://github.com/Aasim-T/Aasim-T/blob/main/src/knot.js) with a custom shader. The [refresh workflow](https://github.com/Aasim-T/Aasim-T/actions/workflows/activity.yml) publishes the skyline and its daily counts to the [activity branch](https://github.com/Aasim-T/Aasim-T/tree/activity) twice a day.
 
 To rebuild the artwork, use PowerShell with Node.js 24 and Chrome installed.
 
@@ -66,6 +42,7 @@ npm run build
 npm run poster
 npm run artwork
 Start-Process .\docs\index.html
+Start-Process .\docs\skyline.html
 ```
 
 For a manual data refresh, use **Actions → Refresh profile graphics → Run workflow** on `main`. The workflow uses GitHub’s built-in token. For a local preview, `npm run activity` reads `GH_TOKEN` from the environment and writes to `generated/`. Calendar visibility depends on the account behind the token.
