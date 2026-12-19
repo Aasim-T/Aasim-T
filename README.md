@@ -9,22 +9,6 @@ I’m Aasim. I study Computer Science and Engineering. I build web apps, and I�
 
 [Email](mailto:mohammedaasimb.e@gmail.com) · [LinkedIn](https://linkedin.com/in/mohammed-aasim-t) · [LeetCode](https://leetcode.com/u/M-Aasim/) · [3D portfolio](https://aasim-t.github.io/Aasim-T/)
 
-## Projects
-
-### [Aran](https://github.com/Aasim-T/Aran)
-
-In this drone delivery simulator, a clear drop zone at takeoff doesn’t guarantee a clear drop zone at delivery. Aran checks again before releasing the parcel.
-
-The [Solidity policy](https://github.com/Aasim-T/Aran/blob/main/src/blackbox/ReleasePolicy.sol) ignores expired camera reports. The [demo](https://github.com/Aasim-T/Aran/blob/main/DEMO.md) shows two runs, one with a clear drop zone and one with a person in it.
-
-### [Technoax](https://github.com/Aasim-T/Technoax)
-
-Technoax looks for signs of manipulation in video, audio and text. For video, the [FastAPI endpoint](https://github.com/Aasim-T/Technoax/blob/main/backend-video/api/analyze_video.py) returns the risk score alongside the frame count, blur, brightness and face detections.
-
-### [Zero-knowledge age check](https://github.com/Aasim-T/zk-age-verify)
-
-A small experiment in keeping a birth year private. The [Circom circuit](https://github.com/Aasim-T/zk-age-verify/blob/main/circuits/ageProof.circom) checks `birthYear + 18 ≤ currentYear`. It uses fictional data and only compares years, so it can’t tell whether someone has had their birthday yet.
-
 ## Contribution skyline
 
 [![A year of GitHub contributions drawn as a skyline. Each tower represents one day.](https://raw.githubusercontent.com/Aasim-T/Aasim-T/activity/skyline.svg)](https://aasim-t.github.io/Aasim-T/skyline.html)
