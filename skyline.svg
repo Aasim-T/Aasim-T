@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="371.5" viewBox="0 0 1200 371.5" role="img">
-<title>Contribution skyline · 24 Dec 2025 – 23 Dec 2026</title>
+<title>Contribution skyline · 25 Dec 2025 – 24 Dec 2026</title>
 <desc>Each block represents one day. Taller blocks mean more contributions. Peak of 53 on 16 Dec 2026.</desc>
 <defs>
 <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#284867"/></pattern>
@@ -8,14 +8,9 @@
 </defs>
 <rect width="100%" height="100%" fill="#0c233d"/>
 <rect width="100%" height="100%" fill="url(#grid)"/>
-<text x="40" y="51">24 Dec 2025 – 23 Dec 2026</text>
+<text x="40" y="51">25 Dec 2025 – 24 Dec 2026</text>
 <text x="1160" y="51" text-anchor="end">Peak of 53 on 16 Dec 2026</text>
 <g transform="translate(0 -118.5)">
-<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(106 287)">
-<title>2025-12-24 · 0</title>
-<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
-<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
-<use xlink:href="#roof" fill="#193755"/></g>
 <g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(95 301)">
 <title>2025-12-25 · 0</title>
 <path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
@@ -1833,6 +1828,11 @@
 <use xlink:href="#roof" fill="#193755"/></g>
 <g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1094 365)">
 <title>2026-12-23 · 0</title>
+<path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
+<path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
+<use xlink:href="#roof" fill="#193755"/></g>
+<g stroke="#456785" stroke-width="1.1" stroke-linejoin="round" transform="translate(1083 379)">
+<title>2026-12-24 · 0</title>
 <path fill="#0c233d" d="M17 1.35l-10 13v3l10 -13Z"/>
 <path fill="#102b46" d="M-10 13l17 1.35v3l-17 -1.35Z"/>
 <use xlink:href="#roof" fill="#193755"/></g>
